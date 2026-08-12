@@ -188,7 +188,7 @@ def select_center_object(segmentation):
         return selected_mask
 
 
-def get_ring_mask(cell_mask, thickness=2, pixel_size=1):
+def get_ring_mask(cell_mask, thickness=2, pixel_size=1.0):
     """Calculates membrane mask from cell mask as a 'Ring'"""
     outside_dist = ndi.distance_transform_edt(cell_mask == 0) * pixel_size
     inside_dist = ndi.distance_transform_edt(cell_mask > 0) * pixel_size

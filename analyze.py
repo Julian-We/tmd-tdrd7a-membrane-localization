@@ -3,7 +3,9 @@ from pathlib import Path
 from segmenter import SegmentationModel
 from skimage.measure import label
 import numpy as np
-from utils import get_ring_mask
+from utils import get_ring_mask, select_center_object
+from scipy import ndimage as ndi
+import matplotlib.pyplot as plt
 
 # root = Path("/Volumes/Kur/paper_data_sorted/ALFAtag/19xALFAtag_confo_KT/all_data")
 root = Path("/Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/")
@@ -17,7 +19,7 @@ list_of_samples = [
 _MODELS_DIR = Path("/Users/icb_remote/Documents/JW/py/packages/gamgee/models/msam/")
 
 ######## Project variables #########
-recompute_masks = False
+recompute_masks = True
 projection_function = np.max  # np.mean, np.max, np.median
 membrane_thickness = 3  # micrometers, for cell mask expansion
 pixel_size = 6.5 / 63  # micrometers, for cell mask expansion
@@ -51,17 +53,11 @@ sm_g = SegmentationModel(
     upsampling_factor=3,
 )
 
-# sm_g = None
-sm_g = SegmentationModel(
-    path=Path(
-        "/Users/icb_remote/Documents/JW/py/packages/gamgee/models/msam/sam_granules_refined_up3_35416497/"
-    ),
-    model_type="vit_l_lm",
-    upsampling_factor=3,
+fig_contanct_sheet, ax_contact_sheet = plt.subplots(
+    len(list_of_samples), 3, figsize=(9, len(list_of_samples) * 3)
 )
 
-
-for sample_dir in list_of_samples:
+for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
     print(f"Processing sample: {sample_dir.name}")
     raw_img_dir = sample_dir / "original_raw"
     raw_img_path = next(raw_img_dir.glob("*.tif"), None)
@@ -70,24 +66,65 @@ for sample_dir in list_of_samples:
     for dir_path in [mask_dir, images_dir]:
         dir_path.mkdir(exist_ok=True, parents=True)
 
-    img_nls, img_gra, img_dnd = tiff.imread(raw_img_path)
+    img_nls, img_gra, img_dnd = projection_function(tiff.imread(raw_img_path), axis=0)
 
     if recompute_masks:
         seg_nucleus = label(sm_nucleus.segment(img_nls))
         seg_cell = label(sm_cell.segment(img_nls))
         seg_gra = label(sm_g.segment(img_gra))
         seg_dnd = label(sm_g.segment(img_dnd))
+        seg_background = np.zeros_like(seg_nucleus, dtype=np.uint8)
+        seg_background[seg_cell == 0] = 1
 
         tiff.imwrite(mask_dir / "nucleus.tif", seg_nucleus)
-        tiff.imwrite(mask_dir / "cell.tif", seg_cell)
+        tiff.imwrite(mask_dir / "cell.tif", label(select_center_object(seg_cell)))
         tiff.imwrite(mask_dir / "gra.tif", seg_gra)
         tiff.imwrite(mask_dir / "dnd.tif", seg_dnd)
+        tiff.imwrite(mask_dir / "background.tif", label(seg_background))
     else:
         seg_nucleus = label(tiff.imread(mask_dir / "nucleus.tif"))
         seg_cell = label(tiff.imread(mask_dir / "cell.tif"))
         seg_gra = label(tiff.imread(mask_dir / "gra.tif"))
         seg_dnd = label(tiff.imread(mask_dir / "dnd.tif"))
+        seg_background = label(tiff.imread(mask_dir / "background.tif"))
 
     seg_cell_ring = get_ring_mask(
         seg_cell, thickness=membrane_thickness, pixel_size=pixel_size
     )
+    distance_from_cell = ndi.distance_transform_edt(seg_cell == 0) * pixel_size
+
+    ax[0].imshow(img_nls, cmap="gray")
+    ax[0].contour(seg_cell, colors="r", linewidths=0.5)
+    ax[0].contour(seg_nucleus, colors="b", linewidths=0.5)
+    ax[0].contour(seg_cell_ring, colors="g", linewidths=0.5)
+    ax[0].set_title("NLS")
+    ax[1].imshow(img_gra, cmap="gray")
+    ax[1].set_title("GRA")
+    ax[2].imshow(img_dnd, cmap="gray")
+    ax[2].set_title("DND")
+    ax[0].axis("off")
+    ax[1].axis("off")
+    ax[2].axis("off")
+
+    # Normalize images to nls
+    cell_mean_nls = np.mean(img_nls[seg_cell > 0])
+    img_gra_normalized = img_gra / cell_mean_nls
+    img_dnd_normalized = img_dnd / cell_mean_nls
+
+    for intensity_image, name in zip(
+        [img_gra_normalized, img_dnd_normalized],
+        ["gra", "dnd"],
+    ):
+        shape = intensity_image.shape
+
+        for x_pos in range(shape[0]):
+            for y_pos in range(shape[1]):
+                if not seg_cell[x_pos, y_pos] > 0:
+                    continue  # Skip pixels outside the cell mask
+                pixel_measurements = {
+                    "distance_from_cell": distance_from_cell[x_pos, y_pos],
+                    "marker": name,
+                    "intensity": intensity_image[x_pos, y_pos],
+                    "is_ring": seg_cell_ring[x_pos, y_pos] > 0,
+                }
+plt.savefig(output_dir / "contact_sheet.png", dpi=300)
