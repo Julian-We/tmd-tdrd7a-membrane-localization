@@ -7,6 +7,8 @@ from skimage.measure import label, regionprops
 from tifffile import TiffFile
 import matplotlib.pyplot as plt
 from scipy import stats
+from time import time
+import re
 
 
 def parametric(data_set1, data_set2):
@@ -200,3 +202,37 @@ def get_ring_mask(cell_mask, thickness=2, pixel_size=1.0):
 def confine_mask_to_cell(mask, cell_mask):
     """Confines a mask to the area defined by the cell mask."""
     return mask * cell_mask
+
+
+def extract_date(s: str) -> str:
+    m = re.search(r"(?<!\d)(\d{4}-\d{2}-\d{2})(?!\d)", s)
+    return m.group(1)
+
+
+def read_image(raw_img_path):
+    """Read image from path, handling both TIFF and other formats."""
+    if raw_img_path.suffix.lower() in [".tif", ".tiff"]:
+        return tiff.imread(raw_img_path)
+    else:
+        with Image.open(raw_img_path) as img:
+            return np.array(img)
+
+
+_LOG_DICT = {}
+
+
+def logger(message, verbose=False):
+    """Log message under exact timestamp, and optionally print it."""
+    if verbose:
+        print(message)
+
+    _LOG_DICT[time()] = message
+
+
+def save_log(log_path, verbose=True):
+    with open(log_path, "w") as f:
+        log_items = sorted(_LOG_DICT.items())
+        for timestamp, message in log_items:
+            f.write(f"{timestamp}: {message}\n")
+            if verbose:
+                print(f"{timestamp}: {message}")
