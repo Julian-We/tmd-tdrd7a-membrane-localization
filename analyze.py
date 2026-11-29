@@ -1,7 +1,7 @@
 import tifffile as tiff
 from pathlib import Path
 from segmenter import SegmentationModel
-from skimage.measure import label
+from skimage.measure import label, regionprops
 import numpy as np
 from utils import get_ring_mask, select_center_object, logger, extract_date, save_log
 from filtering import segment_spots
@@ -26,7 +26,7 @@ _MODELS_DIR = Path("/Users/icb_remote/Documents/JW/py/packages/gamgee/models/msa
 logger(f"Models directory: {_MODELS_DIR}")
 
 ######## Project variables #########
-recompute_masks = True
+recompute_masks = False
 projection_function = np.max  # np.mean, np.max, np.median
 membrane_thickness = 1  # micrometers, for cell mask expansion
 pixel_size = 6.5 / 63  # micrometers, for cell mask expansion
@@ -35,42 +35,52 @@ mad_k = 5.0  # MAD threshold multiplier, calibrate on negative controls
 min_spot_area = 4  # drop sub-PSF-sized survivors
 camera_offset = 0.0  # camera baseline in ADU, from a dark frame
 stabilize_intensity = False  # Anscombe variance-stabilizing transform
+use_mad_masks = False  # Switch between MAD and mSAM masks for spot detection
 ###################################
 
 # sm = SegmentationModel(path=None, model_type="vit_l_lm", upsampling_factor=1)
 # sm = None
 
+if recompute_masks:
+    logger("Recomputing masks for all samples.")
 
-sm_nucleus = SegmentationModel(
-    path=_MODELS_DIR / "sam_large_blobs_up1_39588443",
-    # dict(path="/Users/julian/local_files/microSAM/sam_large_blobs_up1_35560455",
-    model_type="vit_l_lm",
-    friendly_name="µSAM Nucleus (NLS) model",
-    cell_compartment="nucleus",
-    upsampling_factor=1,
-)
-sm_cell = SegmentationModel(
-    path=_MODELS_DIR / "sam_large_blobs_up1_39680278",
-    # dict(path="/Users/julian/local_files/microSAM/sam_large_blobs_up1_35560456",
-    model_type="vit_l_lm",
-    friendly_name="µSAM Cell (NLS) model",
-    cell_compartment="cell",
-    upsampling_factor=1,
-)
-sm_g = SegmentationModel(
-    path=_MODELS_DIR / "sam_granules_refined_up3_34917658",
-    # dict(path="/Users/julian/local_files/microSAM/sam_granules_refined_up3_35416497",
-    model_type="vit_l_lm",
-    friendly_name="µSAM Granules model",
-    cell_compartment="granules",
-    upsampling_factor=3,
-)
+    sm_nucleus = SegmentationModel(
+        path=_MODELS_DIR / "sam_large_blobs_up1_39588443",
+        # dict(path="/Users/julian/local_files/microSAM/sam_large_blobs_up1_35560455",
+        model_type="vit_l_lm",
+        friendly_name="µSAM Nucleus (NLS) model",
+        cell_compartment="nucleus",
+        upsampling_factor=1,
+    )
+    sm_cell = SegmentationModel(
+        path=_MODELS_DIR / "sam_large_blobs_up1_39680278",
+        # dict(path="/Users/julian/local_files/microSAM/sam_large_blobs_up1_35560456",
+        model_type="vit_l_lm",
+        friendly_name="µSAM Cell (NLS) model",
+        cell_compartment="cell",
+        upsampling_factor=1,
+    )
+    sm_g = SegmentationModel(
+        path=_MODELS_DIR / "sam_granules_refined_up3_34917658",
+        # dict(path="/Users/julian/local_files/microSAM/sam_granules_refined_up3_35416497",
+        model_type="vit_l_lm",
+        friendly_name="µSAM Granules model",
+        cell_compartment="granules",
+        upsampling_factor=3,
+    )
+
+else:
+    logger("Using precomputed masks for all samples.")
+    sm_nucleus = None
+    sm_cell = None
+    sm_g = None
 
 fig_contanct_sheet, ax_contact_sheet = plt.subplots(
     len(list_of_samples), 3, figsize=(9, len(list_of_samples) * 3)
 )
 
 results = []
+results_granules = []
 for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
     logger(f"Processing sample: {sample_dir.name}")
     sample_dirname = str(sample_dir.name.lower())
@@ -82,7 +92,6 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
     elif "mo1" in sample_dirname and "tmd" not in sample_dirname:
         condition = "CTRL"
     else:
-        save_log(output_dir / "processing.log", verbose=True)
         raise ValueError(f"Unknown condition for sample: {sample_dir.name}")
 
     logger(f"Assigned condition: {condition}")
@@ -112,7 +121,7 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
         seg_background = np.zeros_like(seg_nucleus, dtype=np.uint8)
         seg_background[seg_cell == 0] = 1
 
-        tiff.imwrite(mask_dir / "nucleus.tif", seg_nucleus)
+        tiff.imwrite(mask_dir / "nucleus.tif", seg_nucleus, imagej=True)
         tiff.imwrite(mask_dir / "cell.tif", label(select_center_object(seg_cell)))
         tiff.imwrite(mask_dir / "gra.tif", seg_gra)
         tiff.imwrite(mask_dir / "dnd.tif", seg_dnd)
@@ -154,16 +163,32 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
     ):
         shape = intensity_image.shape
 
-        spot_labels, n_spots, spot_threshold = segment_spots(
-            raw_image,
-            sigma=dog_sigma,
-            k=mad_k,
-            min_area=min_spot_area,
-            offset=camera_offset,
-            stabilize=stabilize_intensity,
-        )
+        meta_data = {
+            "cell_uid": cell_uid,
+            "condition": condition,
+            "marker": name,
+        }
+        if use_mad_masks:
+            spot_labels, n_spots, spot_threshold = segment_spots(
+                raw_image,
+                sigma=dog_sigma,
+                k=mad_k,
+                min_area=min_spot_area,
+                offset=camera_offset,
+                stabilize=stabilize_intensity,
+            )
+            thresholded_mask = spot_labels > 0
+            labels = spot_labels
+        else:
+            if name == "gra":
+                thresholded_mask = seg_gra > 0
+                labels = seg_gra
+            elif name == "dnd":
+                thresholded_mask = seg_dnd > 0
+                labels = seg_dnd
+            else:
+                raise ValueError(f"Unknown marker name: {name}")
 
-        thresholded_mask = spot_labels > 0
         if name == "gra":
             ax[1].contour(thresholded_mask, colors="y", linewidths=0.5)
         else:
@@ -176,30 +201,80 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
                 if not thresholded_mask[x_pos, y_pos]:
                     continue  # Skip pixels below the threshold
 
-                pixel_measurements = {
-                    "cell_uid": cell_uid,
-                    "condition": condition,
-                    "marker": name,
-                    "distance_from_cell": distance_from_cell[x_pos, y_pos],
-                    "intensity": intensity_image[x_pos, y_pos],
-                    "is_ring": seg_cell_ring[x_pos, y_pos] > 0,
-                }
+                pixel_measurements = meta_data.copy()
+                pixel_measurements.update(
+                    {
+                        "distance_from_cell": distance_from_cell[x_pos, y_pos],
+                        "intensity": intensity_image[x_pos, y_pos],
+                        "is_ring": seg_cell_ring[x_pos, y_pos] > 0,
+                    }
+                )
                 results.append(pixel_measurements)
+
+        labels = label(labels)
+        props = regionprops(labels, intensity_image=intensity_image)
+        for region in props:
+            label_ring_mask = seg_cell_ring[labels == region.label]
+            granule_measurements = meta_data.copy()
+            granule_measurements.update(
+                {
+                    "granule_id": region.label,
+                    "granule_area": region.area * (pixel_size**2),
+                    "granule_mean_intensity": region.intensity_mean,
+                    "granule_centroid_x": region.centroid[1],
+                    "granule_centroid_y": region.centroid[0],
+                    "granule_distance_from_cell": distance_from_cell[
+                        int(region.centroid[0]), int(region.centroid[1])
+                    ],
+                    "is_ring": bool(np.any(label_ring_mask > 0)),
+                }
+            )
+            results_granules.append(granule_measurements)
 plt.savefig(output_dir / "contact_sheet.png", dpi=300)
 plt.close(fig_contanct_sheet)
 
 
 df = pd.DataFrame(results)
-print(df.head())
+df_per_cell = df.groupby(["cell_uid", "condition", "marker"]).agg("mean").reset_index()
+logger(f"Total pixel measurements collected: {len(results)}")
+logger(f"Saving pixel measurements to {output_dir / 'pixel_measurements.csv'}")
+
+df.to_csv(output_dir / "pixel_measurements.csv", index=False)
+
+df_granules = pd.DataFrame(results_granules)
+df_granules.to_csv(output_dir / "granule_measurements.csv", index=False)
 
 
-fig_kde, ax_kde = plt.subplots(figsize=(6, 4))
+fig_kde_pixels, ax_kde_pixels = plt.subplots(figsize=(6, 4))
 sns.kdeplot(
-    data=df.query("marker == 'gra'"),
+    data=df_per_cell.query("marker == 'gra'"),
     x="distance_from_cell",
-    ax=ax_kde,
+    hue="condition",
+    ax=ax_kde_pixels,
     fill=True,
     common_norm=False,
     alpha=0.5,
 )
+fig_kde_pixels.suptitle(
+    "Distance from GRA pixels to cell edge by condition and cell_uid"
+)
 plt.savefig(output_dir / "gra_distance_kde.png", dpi=300)
+plt.close(fig_kde_pixels)
+
+fig_kde_granules, ax_kde_granules = plt.subplots(figsize=(6, 4))
+sns.kdeplot(
+    data=df_granules.query("marker == 'gra'"),
+    x="granule_distance_from_cell",
+    hue="condition",
+    ax=ax_kde_granules,
+    fill=True,
+    common_norm=False,
+    alpha=0.5,
+)
+fig_kde_granules.suptitle(
+    "Distance from GRA granules to cell edge by condition and cell_uid"
+)
+plt.savefig(output_dir / "gra_granule_distance_kde.png", dpi=300)
+
+
+save_log(output_dir / "processing.txt", verbose=True)
