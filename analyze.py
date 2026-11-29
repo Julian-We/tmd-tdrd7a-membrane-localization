@@ -1,3 +1,5 @@
+import re
+from time import time
 import tifffile as tiff
 from pathlib import Path
 from segmenter import SegmentationModel
@@ -21,6 +23,8 @@ output_dir.mkdir(exist_ok=True, parents=True)
 list_of_samples = [
     p for p in root.iterdir() if p.is_dir() and not p.name.startswith(".")
 ]
+logger(f"Found {len(list_of_samples)} samples to process.")
+run_start_time = time()
 
 _MODELS_DIR = Path("/Users/icb_remote/Documents/JW/py/packages/gamgee/models/msam/")
 logger(f"Models directory: {_MODELS_DIR}")
@@ -84,14 +88,21 @@ results_granules = []
 for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
     logger(f"Processing sample: {sample_dir.name}")
     sample_dirname = str(sample_dir.name.lower())
+    # Match "mo1"/"mo27"/"tmd" as exact terms, not substrings, so e.g.
+    # "mo10", "mo11", ... "mo19" don't get misclassified as "mo1".
+    is_mo27 = re.search(r"(?<!\d)mo27(?!\d)", sample_dirname) is not None
+    is_mo1 = re.search(r"(?<!\d)mo1(?!\d)", sample_dirname) is not None
+    is_tmd = re.search(r"(?<!\d)tmd(?!\d)", sample_dirname) is not None
+
     condition = None
-    if "mo27" in sample_dirname and "tmd" not in sample_dirname:
+    if is_mo27 and not is_tmd:
         condition = "KD"
-    elif "mo27" in sample_dirname and "tmd" in sample_dirname:
+    elif is_mo27 and is_tmd:
         condition = "TMD"
-    elif "mo1" in sample_dirname and "tmd" not in sample_dirname:
+    elif is_mo1 and not is_tmd:
         condition = "CTRL"
     else:
+        # Note: mo1 + tmd is not a valid experimental condition.
         raise ValueError(f"Unknown condition for sample: {sample_dir.name}")
 
     logger(f"Assigned condition: {condition}")
@@ -100,12 +111,17 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
     cell_uid, pathname = sample_dir.name.split("__", 1)
     raw_img_dir = sample_dir / "original_raw"
     raw_img_path = next(raw_img_dir.glob("*.tif"), None)
+    if raw_img_path is None:
+        logger(f"ERROR: no raw .tif file found in {raw_img_dir}")
+        raise FileNotFoundError(f"No raw .tif file found in {raw_img_dir}")
+    logger(f"Raw image: {raw_img_path.name}")
     mask_dir = sample_dir / "masks"
     images_dir = sample_dir / "images"
     for dir_path in [mask_dir, images_dir]:
         dir_path.mkdir(exist_ok=True, parents=True)
 
     img_projected = projection_function(tiff.imread(raw_img_path), axis=0)
+    logger(f"Projected image shape: {img_projected.shape}")
 
     if date == "2025-09-15":
         img_gra, img_nls = img_projected
@@ -115,23 +131,25 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
 
     if recompute_masks:
         seg_nucleus = label(sm_nucleus.segment(img_nls))
-        seg_cell = label(sm_cell.segment(img_nls))
+        seg_cell = label(select_center_object(label(sm_cell.segment(img_nls))))
         seg_gra = label(sm_g.segment(img_gra))
         seg_dnd = label(sm_g.segment(img_dnd))
         seg_background = np.zeros_like(seg_nucleus, dtype=np.uint8)
         seg_background[seg_cell == 0] = 1
 
         tiff.imwrite(mask_dir / "nucleus.tif", seg_nucleus, imagej=True)
-        tiff.imwrite(mask_dir / "cell.tif", label(select_center_object(seg_cell)))
+        tiff.imwrite(mask_dir / "cell.tif", seg_cell)
         tiff.imwrite(mask_dir / "gra.tif", seg_gra)
         tiff.imwrite(mask_dir / "dnd.tif", seg_dnd)
         tiff.imwrite(mask_dir / "background.tif", label(seg_background))
+        logger(f"Computed and saved masks to {mask_dir}")
     else:
         seg_nucleus = label(tiff.imread(mask_dir / "nucleus.tif"))
         seg_cell = label(tiff.imread(mask_dir / "cell.tif"))
         seg_gra = label(tiff.imread(mask_dir / "gra.tif"))
         seg_dnd = label(tiff.imread(mask_dir / "dnd.tif"))
         seg_background = label(tiff.imread(mask_dir / "background.tif"))
+        logger(f"Loaded precomputed masks from {mask_dir}")
 
     seg_cell_ring = get_ring_mask(
         seg_cell, thickness=membrane_thickness, pixel_size=pixel_size
@@ -153,6 +171,7 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
 
     # Normalize images to nls
     cell_mean_nls = np.mean(img_nls[seg_cell > 0])
+    logger(f"Cell mean NLS intensity (normalization factor): {cell_mean_nls:.4f}")
     img_gra_normalized = img_gra / cell_mean_nls
     img_dnd_normalized = img_dnd / cell_mean_nls
 
@@ -177,6 +196,10 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
                 offset=camera_offset,
                 stabilize=stabilize_intensity,
             )
+            logger(
+                f"{name}: MAD spot threshold={spot_threshold:.3f}, "
+                f"raw spots detected={n_spots}"
+            )
             thresholded_mask = spot_labels > 0
             labels = spot_labels
         else:
@@ -189,30 +212,34 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
             else:
                 raise ValueError(f"Unknown marker name: {name}")
 
+        labels = np.where(seg_cell > 0, labels, 0)
+        thresholded_mask = thresholded_mask & (seg_cell > 0)
+
         if name == "gra":
             ax[1].contour(thresholded_mask, colors="y", linewidths=0.5)
         else:
             ax[2].contour(thresholded_mask, colors="y", linewidths=0.5)
 
-        for x_pos in range(shape[0]):
-            for y_pos in range(shape[1]):
-                if not seg_cell[x_pos, y_pos] > 0:
-                    continue  # Skip pixels outside the cell mask
-                if not thresholded_mask[x_pos, y_pos]:
-                    continue  # Skip pixels below the threshold
-
-                pixel_measurements = meta_data.copy()
-                pixel_measurements.update(
-                    {
-                        "distance_from_cell": distance_from_cell[x_pos, y_pos],
-                        "intensity": intensity_image[x_pos, y_pos],
-                        "is_ring": seg_cell_ring[x_pos, y_pos] > 0,
-                    }
-                )
-                results.append(pixel_measurements)
+        valid_mask = (seg_cell > 0) & thresholded_mask
+        results.append(
+            pd.DataFrame(
+                {
+                    "cell_uid": cell_uid,
+                    "condition": condition,
+                    "marker": name,
+                    "distance_from_cell": distance_from_cell[valid_mask],
+                    "intensity": intensity_image[valid_mask],
+                    "is_ring": seg_cell_ring[valid_mask] > 0,
+                }
+            )
+        )
 
         labels = label(labels)
         props = regionprops(labels, intensity_image=intensity_image)
+        logger(
+            f"{name}: {int(valid_mask.sum())} pixels above threshold within cell, "
+            f"{len(props)} granules detected (cell {cell_uid})"
+        )
         for region in props:
             label_ring_mask = seg_cell_ring[labels == region.label]
             granule_measurements = meta_data.copy()
@@ -232,16 +259,34 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
             results_granules.append(granule_measurements)
 plt.savefig(output_dir / "contact_sheet.png", dpi=300)
 plt.close(fig_contanct_sheet)
+logger(f"Saved contact sheet to {output_dir / 'contact_sheet.png'}")
 
 
-df = pd.DataFrame(results)
+df = (
+    pd.concat(results, ignore_index=True)
+    if results
+    else pd.DataFrame(
+        columns=[
+            "cell_uid",
+            "condition",
+            "marker",
+            "distance_from_cell",
+            "intensity",
+            "is_ring",
+        ]
+    )
+)
 df_per_cell = df.groupby(["cell_uid", "condition", "marker"]).agg("mean").reset_index()
-logger(f"Total pixel measurements collected: {len(results)}")
+condition_counts = df.drop_duplicates("cell_uid")["condition"].value_counts().to_dict()
+logger(f"Samples per condition: {condition_counts}")
+logger(f"Total pixel measurements collected: {len(df)}")
 logger(f"Saving pixel measurements to {output_dir / 'pixel_measurements.csv'}")
 
 df.to_csv(output_dir / "pixel_measurements.csv", index=False)
 
 df_granules = pd.DataFrame(results_granules)
+logger(f"Total granule measurements collected: {len(df_granules)}")
+logger(f"Saving granule measurements to {output_dir / 'granule_measurements.csv'}")
 df_granules.to_csv(output_dir / "granule_measurements.csv", index=False)
 
 
@@ -260,6 +305,7 @@ fig_kde_pixels.suptitle(
 )
 plt.savefig(output_dir / "gra_distance_kde.png", dpi=300)
 plt.close(fig_kde_pixels)
+logger(f"Saved GRA pixel-distance KDE to {output_dir / 'gra_distance_kde.png'}")
 
 fig_kde_granules, ax_kde_granules = plt.subplots(figsize=(6, 4))
 sns.kdeplot(
@@ -275,6 +321,12 @@ fig_kde_granules.suptitle(
     "Distance from GRA granules to cell edge by condition and cell_uid"
 )
 plt.savefig(output_dir / "gra_granule_distance_kde.png", dpi=300)
+logger(
+    f"Saved GRA granule-distance KDE to {output_dir / 'gra_granule_distance_kde.png'}"
+)
 
-
+logger(
+    f"Finished processing {len(list_of_samples)} samples in "
+    f"{time() - run_start_time:.1f}s"
+)
 save_log(output_dir / "processing.txt", verbose=True)
