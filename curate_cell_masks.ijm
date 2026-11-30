@@ -20,7 +20,7 @@
 // ------------------------- settings ---------------------------------
 CHANNEL        = 2;              // channel to display
 RAW_SUBDIR     = "original_raw";
-RAW_EXT        = ".lsm";
+RAW_EXT        = ".tif";
 MASK_SUBDIR    = "masks";
 MASK_NAME      = "cell.tif";
 ID_CHARS       = 8;              // how many characters of the name to show

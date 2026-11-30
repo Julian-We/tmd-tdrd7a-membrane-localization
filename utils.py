@@ -5,38 +5,8 @@ import tifffile as tiff
 import scipy.ndimage as ndi
 from skimage.measure import label, regionprops
 from tifffile import TiffFile
-import matplotlib.pyplot as plt
-from scipy import stats
 from time import time
 import re
-
-
-def parametric(data_set1, data_set2):
-    set1_normal = stats.normaltest(data_set1).pvalue > 0.05
-    set2_normal = stats.normaltest(data_set2).pvalue > 0.05
-
-    return min(set1_normal, set2_normal)
-
-
-def statistical_analysis(data_set1: list, data_set2: list):
-    if parametric(data_set1, data_set2):
-        t_statistic, p_value = stats.ttest_ind(data_set1, data_set2)
-        test_type = "t-test"
-    else:
-        t_statistic, p_value = stats.mannwhitneyu(data_set1, data_set2)
-        test_type = "Mann-Whitney U test"
-    return test_type, t_statistic, p_value
-
-
-def get_stars(p_value):
-    if p_value < 0.001:
-        return "***"
-    elif p_value < 0.01:
-        return "**"
-    elif p_value < 0.05:
-        return "*"
-    else:
-        return "ns"
 
 
 def lsm_pixel_size(path):
@@ -121,8 +91,6 @@ def preprocess(image_data, upsample_factor=3, final_size=450, verbose=False):
                 print(
                     f"Image is already at final size: {final_size}x{final_size}. No processing needed."
                 )
-        else:
-            raise ValueError(f"Image≠≠")
     else:
         raise ValueError(f"Image data must be square but has shape {image_data.shape}.")
 
@@ -209,15 +177,6 @@ def extract_date(s: str) -> str:
     return m.group(1)
 
 
-def read_image(raw_img_path):
-    """Read image from path, handling both TIFF and other formats."""
-    if raw_img_path.suffix.lower() in [".tif", ".tiff"]:
-        return tiff.imread(raw_img_path)
-    else:
-        with Image.open(raw_img_path) as img:
-            return np.array(img)
-
-
 _LOG_DICT = {}
 
 
@@ -238,7 +197,7 @@ def save_log(log_path, verbose=True):
                 print(f"{timestamp}: {message}")
 
 
-def select_center_slice(iamge_stack, axis=0):
+def select_center_slice(image_stack, axis=0):
     """Take the axial slice closest to the center of the image stack."""
-    n_slices = iamge_stack.shape[axis]
-    return np.take(iamge_stack, n_slices // 2, axis=axis)
+    n_slices = image_stack.shape[axis]
+    return np.take(image_stack, n_slices // 2, axis=axis)
