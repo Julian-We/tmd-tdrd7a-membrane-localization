@@ -32,15 +32,17 @@ logger(f"Models directory: {_MODELS_DIR}")
 ######## Project variables #########
 recompute_masks = False
 projection_function = np.max  # np.mean, np.max, np.median
-membrane_thickness = 1  # micrometers, for cell mask expansion
+membrane_thickness = 0.5  # micrometers, for cell mask expansion
 pixel_size = 6.5 / 63  # micrometers, for cell mask expansion
 dog_sigma = 1.5  # PSF sigma in pixels, for DoG spot filter
 mad_k = 5.0  # MAD threshold multiplier, calibrate on negative controls
 min_spot_area = 4  # drop sub-PSF-sized survivors
 camera_offset = 0.0  # camera baseline in ADU, from a dark frame
 stabilize_intensity = False  # Anscombe variance-stabilizing transform
-use_mad_masks = False  # Switch between MAD and mSAM masks for spot detection
+use_mad_masks = True  # Switch between MAD and mSAM masks for spot detection
 ###################################
+mask_method = "MAD" if use_mad_masks else "mSAM"
+logger(f"Granule mask method: {mask_method}")
 
 # sm = SegmentationModel(path=None, model_type="vit_l_lm", upsampling_factor=1)
 # sm = None
@@ -83,8 +85,9 @@ fig_contanct_sheet, ax_contact_sheet = plt.subplots(
     len(list_of_samples), 3, figsize=(9, len(list_of_samples) * 3)
 )
 
-results = []
+results_pixel = []
 results_granules = []
+results_cell = []
 for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
     logger(f"Processing sample: {sample_dir.name}")
     sample_dirname = str(sample_dir.name.lower())
@@ -162,9 +165,9 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
     ax[0].contour(seg_cell_ring, colors="g", linewidths=0.5)
     ax[0].set_title("NLS")
     ax[1].imshow(img_gra, cmap="gray")
-    ax[1].set_title("GRA")
+    ax[1].set_title(f"GRA ({mask_method})")
     ax[2].imshow(img_dnd, cmap="gray")
-    ax[2].set_title("DND")
+    ax[2].set_title(f"DND ({mask_method})")
     ax[0].axis("off")
     ax[1].axis("off")
     ax[2].axis("off")
@@ -215,13 +218,12 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
         labels = np.where(seg_cell > 0, labels, 0)
         thresholded_mask = thresholded_mask & (seg_cell > 0)
 
-        if name == "gra":
-            ax[1].contour(thresholded_mask, colors="y", linewidths=0.5)
-        else:
-            ax[2].contour(thresholded_mask, colors="y", linewidths=0.5)
+        # Plot exactly the (cell-cropped) mask used for the measurements below
+        contour_ax = ax[1] if name == "gra" else ax[2]
+        contour_ax.contour(labels > 0, levels=[0.5], colors="y", linewidths=0.8)
 
         valid_mask = (seg_cell > 0) & thresholded_mask
-        results.append(
+        results_pixel.append(
             pd.DataFrame(
                 {
                     "cell_uid": cell_uid,
@@ -232,6 +234,35 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
                     "is_ring": seg_cell_ring[valid_mask] > 0,
                 }
             )
+        )
+
+        # Cell interior excluding the edge ring
+        center_mask = (seg_cell > 0) & (seg_cell_ring == 0)
+        results_cell.append(
+            {
+                "cell_uid": cell_uid,
+                "condition": condition,
+                "marker": name,
+                "date": date,
+                "mean_ring_intensity": np.mean(intensity_image[seg_cell_ring > 0]),
+                "mean_cell_intensity": np.mean(intensity_image[seg_cell > 0]),
+                "sum_ring_and_granule_intensity": np.sum(
+                    intensity_image[(seg_cell_ring > 0) & (labels > 0)]
+                ),
+                "rel_mean_ring_intensity_to_cell": np.mean(
+                    intensity_image[seg_cell_ring > 0]
+                )
+                / np.mean(intensity_image[seg_cell > 0]),
+                "rel_mean_ring_intensity_to_center": np.mean(
+                    intensity_image[seg_cell_ring > 0]
+                )
+                / np.mean(intensity_image[center_mask]),
+                # Raw granule-channel ring intensity over raw NLS ring intensity
+                "rel_mean_ring_intensity_granule_over_cell_intensities": np.mean(
+                    raw_image[seg_cell_ring > 0]
+                )
+                / np.mean(img_nls[seg_cell_ring > 0]),
+            }
         )
 
         labels = label(labels)
@@ -257,14 +288,16 @@ for sample_dir, ax in zip(list_of_samples, ax_contact_sheet):
                 }
             )
             results_granules.append(granule_measurements)
-plt.savefig(output_dir / "contact_sheet.png", dpi=300)
+contact_sheet_path = output_dir / f"contact_sheet_{mask_method}.png"
+fig_contanct_sheet.suptitle(f"Granule masks: {mask_method}")
+fig_contanct_sheet.savefig(contact_sheet_path, dpi=300)
 plt.close(fig_contanct_sheet)
-logger(f"Saved contact sheet to {output_dir / 'contact_sheet.png'}")
+logger(f"Saved contact sheet to {contact_sheet_path}")
 
 
 df = (
-    pd.concat(results, ignore_index=True)
-    if results
+    pd.concat(results_pixel, ignore_index=True)
+    if results_pixel
     else pd.DataFrame(
         columns=[
             "cell_uid",
@@ -321,9 +354,102 @@ fig_kde_granules.suptitle(
     "Distance from GRA granules to cell edge by condition and cell_uid"
 )
 plt.savefig(output_dir / "gra_granule_distance_kde.png", dpi=300)
+plt.close(fig_kde_granules)
 logger(
     f"Saved GRA granule-distance KDE to {output_dir / 'gra_granule_distance_kde.png'}"
 )
+
+# Percentage of GRA granules at the cell boundary (is_ring), per cell
+df_gra = df_granules.query("marker == 'gra'").assign(
+    ring_area=lambda d: d["granule_area"] * d["is_ring"]
+)
+df_ring = (
+    df_gra.groupby(["cell_uid", "condition"])
+    .agg(
+        ring_area=("ring_area", "sum"),
+        total_area=("granule_area", "sum"),
+        pct_number=("is_ring", "mean"),
+    )
+    .reset_index()
+)
+df_ring["pct_area"] = 100 * df_ring["ring_area"] / df_ring["total_area"]
+df_ring["pct_number"] *= 100
+df_ring.to_csv(output_dir / "gra_edge_granule_percentage.csv", index=False)
+
+fig_ring, ax_ring = plt.subplots(1, 2, figsize=(8, 4))
+for ax, col, ylabel in zip(
+    ax_ring,
+    ["pct_area", "pct_number"],
+    ["Edge granules (% of area)", "Edge granules (% of number)"],
+):
+    sns.boxplot(data=df_ring, x="condition", y=col, ax=ax, showfliers=False)
+    sns.stripplot(data=df_ring, x="condition", y=col, ax=ax, color="k", size=4)
+    ax.set_ylabel(ylabel)
+fig_ring.suptitle("GRA granules at the cell boundary (per cell)")
+fig_ring.tight_layout()
+fig_ring.savefig(output_dir / "gra_edge_granule_percentage.png", dpi=300)
+plt.close(fig_ring)
+logger(
+    f"Saved GRA edge-granule percentage plot to "
+    f"{output_dir / 'gra_edge_granule_percentage.png'}"
+)
+
+# Per-cell measurements (one row per cell and marker)
+df_cell = pd.DataFrame(results_cell)
+df_cell.to_csv(output_dir / "cell_measurements.csv", index=False)
+logger(f"Saved per-cell measurements to {output_dir / 'cell_measurements.csv'}")
+
+cell_measurements = {
+    "mean_ring_intensity": "Mean ring",
+    "mean_cell_intensity": "Mean cell",
+    "sum_ring_and_granule_intensity": "Sum ring ∩ granule",
+    "rel_mean_ring_intensity_to_cell": "Ring / cell",
+    "rel_mean_ring_intensity_to_center": "Ring / center",
+    "rel_mean_ring_intensity_granule_over_cell_intensities": "Raw ring / NLS ring",
+}
+markers = ["gra", "dnd"]
+condition_order = [
+    c for c in ["CTRL", "KD", "TMD"] if c in set(df_cell.get("condition", []))
+]
+fig_cell, ax_cell = plt.subplots(
+    len(markers),
+    len(cell_measurements),
+    figsize=(4 * len(cell_measurements), 4 * len(markers)),
+    squeeze=False,
+)
+for row, marker in enumerate(markers):
+    df_marker = df_cell.query("marker == @marker") if len(df_cell) else df_cell
+    if marker == "dnd" and len(df_marker):
+        # 2025-09-15 samples have no DND channel (image filled with zeros)
+        df_marker = df_marker.query("date != '2025-09-15'")
+    for col, (measurement, title) in enumerate(cell_measurements.items()):
+        ax = ax_cell[row, col]
+        if len(df_marker):
+            sns.boxplot(
+                data=df_marker,
+                x="condition",
+                y=measurement,
+                order=condition_order,
+                ax=ax,
+                showfliers=False,
+            )
+            sns.stripplot(
+                data=df_marker,
+                x="condition",
+                y=measurement,
+                order=condition_order,
+                ax=ax,
+                color="k",
+                size=4,
+            )
+        ax.set_title(f"{marker.upper()}: {title}")
+        ax.set_ylabel(measurement, fontsize=7)
+        ax.set_xlabel("")
+fig_cell.suptitle("Per-cell measurements (NLS-normalized)")
+fig_cell.tight_layout()
+fig_cell.savefig(output_dir / "cell_measurements.png", dpi=300)
+plt.close(fig_cell)
+logger(f"Saved per-cell measurement plot to {output_dir / 'cell_measurements.png'}")
 
 logger(
     f"Finished processing {len(list_of_samples)} samples in "
