@@ -5,7 +5,14 @@ from pathlib import Path
 from segmenter import SegmentationModel
 from skimage.measure import label, regionprops
 import numpy as np
-from utils import get_ring_mask, select_center_object, logger, extract_date, save_log
+from utils import (
+    get_ring_mask,
+    select_center_object,
+    logger,
+    extract_date,
+    save_log,
+    select_center_slice,
+)
 from filtering import segment_spots
 from scipy import ndimage as ndi
 import matplotlib.pyplot as plt
@@ -31,8 +38,8 @@ logger(f"Models directory: {_MODELS_DIR}")
 
 ######## Project variables #########
 recompute_masks = False
-projection_function = np.max  # np.mean, np.max, np.median
-membrane_thickness = 0.5  # micrometers, for cell mask expansion
+projection_function = select_center_slice  # np.max  # np.mean, np.max, np.median
+membrane_thickness = 0.8  # micrometers, for cell mask expansion
 pixel_size = 6.5 / 63  # micrometers, for cell mask expansion
 dog_sigma = 1.5  # PSF sigma in pixels, for DoG spot filter
 mad_k = 5.0  # MAD threshold multiplier, calibrate on negative controls
@@ -376,14 +383,67 @@ df_ring["pct_area"] = 100 * df_ring["ring_area"] / df_ring["total_area"]
 df_ring["pct_number"] *= 100
 df_ring.to_csv(output_dir / "gra_edge_granule_percentage.csv", index=False)
 
+# Per-cell measurements (one row per cell and marker)
+df_cell = pd.DataFrame(results_cell)
+df_cell.to_csv(output_dir / "cell_measurements.csv", index=False)
+logger(f"Saved per-cell measurements to {output_dir / 'cell_measurements.csv'}")
+
+present_conditions = set(df_ring.get("condition", [])) | set(
+    df_cell.get("condition", [])
+)
+condition_order = [c for c in ["CTRL", "KD", "TMD"] if c in present_conditions]
+color_palette = dict(
+    zip(condition_order, sns.color_palette(n_colors=len(condition_order)))
+)
+
+
+def strip_median_plot(data, y, ax, order, palette):
+    """Jittered points per condition with a black median tick and SD bars."""
+    sns.stripplot(
+        data=data,
+        x="condition",
+        y=y,
+        hue="condition",
+        order=order,
+        hue_order=order,
+        palette=palette,
+        alpha=0.4,
+        size=2,
+        jitter=0.3,
+        legend=False,
+        ax=ax,
+    )
+    sns.pointplot(
+        data=data,
+        x="condition",
+        y=y,
+        hue="condition",
+        order=order,
+        hue_order=order,
+        estimator="median",
+        errorbar="sd",
+        capsize=0.075,
+        linestyle="none",
+        markersize=10,
+        marker="_",
+        markeredgewidth=1,
+        err_kws=dict(linewidth=0.4, color="black"),
+        palette="dark:black",
+        zorder=5,
+        legend=False,
+        ax=ax,
+    )
+    sns.despine(ax=ax)
+
+
 fig_ring, ax_ring = plt.subplots(1, 2, figsize=(8, 4))
 for ax, col, ylabel in zip(
     ax_ring,
     ["pct_area", "pct_number"],
     ["Edge granules (% of area)", "Edge granules (% of number)"],
 ):
-    sns.boxplot(data=df_ring, x="condition", y=col, ax=ax, showfliers=False)
-    sns.stripplot(data=df_ring, x="condition", y=col, ax=ax, color="k", size=4)
+    if len(df_ring):
+        strip_median_plot(df_ring, col, ax, condition_order, color_palette)
     ax.set_ylabel(ylabel)
 fig_ring.suptitle("GRA granules at the cell boundary (per cell)")
 fig_ring.tight_layout()
@@ -394,11 +454,6 @@ logger(
     f"{output_dir / 'gra_edge_granule_percentage.png'}"
 )
 
-# Per-cell measurements (one row per cell and marker)
-df_cell = pd.DataFrame(results_cell)
-df_cell.to_csv(output_dir / "cell_measurements.csv", index=False)
-logger(f"Saved per-cell measurements to {output_dir / 'cell_measurements.csv'}")
-
 cell_measurements = {
     "mean_ring_intensity": "Mean ring",
     "mean_cell_intensity": "Mean cell",
@@ -408,13 +463,10 @@ cell_measurements = {
     "rel_mean_ring_intensity_granule_over_cell_intensities": "Raw ring / NLS ring",
 }
 markers = ["gra", "dnd"]
-condition_order = [
-    c for c in ["CTRL", "KD", "TMD"] if c in set(df_cell.get("condition", []))
-]
 fig_cell, ax_cell = plt.subplots(
     len(markers),
     len(cell_measurements),
-    figsize=(4 * len(cell_measurements), 4 * len(markers)),
+    figsize=(2 * len(cell_measurements), 4 * len(markers)),
     squeeze=False,
 )
 for row, marker in enumerate(markers):
@@ -425,22 +477,8 @@ for row, marker in enumerate(markers):
     for col, (measurement, title) in enumerate(cell_measurements.items()):
         ax = ax_cell[row, col]
         if len(df_marker):
-            sns.boxplot(
-                data=df_marker,
-                x="condition",
-                y=measurement,
-                order=condition_order,
-                ax=ax,
-                showfliers=False,
-            )
-            sns.stripplot(
-                data=df_marker,
-                x="condition",
-                y=measurement,
-                order=condition_order,
-                ax=ax,
-                color="k",
-                size=4,
+            strip_median_plot(
+                df_marker, measurement, ax, condition_order, color_palette
             )
         ax.set_title(f"{marker.upper()}: {title}")
         ax.set_ylabel(measurement, fontsize=7)

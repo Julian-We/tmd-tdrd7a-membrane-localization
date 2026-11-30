@@ -236,3 +236,9 @@ def save_log(log_path, verbose=True):
             f.write(f"{timestamp}: {message}\n")
             if verbose:
                 print(f"{timestamp}: {message}")
+
+
+def select_center_slice(iamge_stack, axis=0):
+    """Take the axial slice closest to the center of the image stack."""
+    n_slices = iamge_stack.shape[axis]
+    return np.take(iamge_stack, n_slices // 2, axis=axis)
