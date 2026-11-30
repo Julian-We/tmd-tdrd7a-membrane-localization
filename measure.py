@@ -70,8 +70,8 @@ def _compute_masks(models, img_nls, img_gra, img_dnd, mask_dir):
     seg_background = np.zeros_like(seg_nucleus, dtype=np.uint8)
     seg_background[seg_cell == 0] = 1
 
-    tiff.imwrite(mask_dir / "nucleus.tif", seg_nucleus, imagej=True)
-    tiff.imwrite(mask_dir / "cell.tif", seg_cell)
+    tiff.imwrite(mask_dir / "nucleus.tif", seg_nucleus.astype("uint8"), imagej=True)
+    tiff.imwrite(mask_dir / "cell.tif", seg_cell.astype("uint8"), imagej=True)
     tiff.imwrite(mask_dir / "gra.tif", seg_gra)
     tiff.imwrite(mask_dir / "dnd.tif", seg_dnd)
     tiff.imwrite(mask_dir / "background.tif", label(seg_background))
@@ -250,7 +250,13 @@ def measure_sample(sample: dict):
                 }
             )
 
-    return pixel_dfs, granule_rows, list(cell_rows.values()), ring_mask, labels_by_marker
+    return (
+        pixel_dfs,
+        granule_rows,
+        list(cell_rows.values()),
+        ring_mask,
+        labels_by_marker,
+    )
 
 
 def build_edge_granule_table(df_granules: pd.DataFrame) -> pd.DataFrame:
@@ -287,9 +293,61 @@ def stat_datasets(df_ring: pd.DataFrame, df_cell: pd.DataFrame):
     datasets = []
     if len(df_ring):
         for measurement in ["pct_area", "pct_number"]:
-            datasets.append(("gra_edge_granule_percentage", "gra", measurement, df_ring))
+            datasets.append(
+                ("gra_edge_granule_percentage", "gra", measurement, df_ring)
+            )
     for marker in cfg.MARKERS:
         df_marker = cell_table_for_marker(df_cell, marker)
         for measurement in cfg.CELL_MEASUREMENTS:
             datasets.append(("cell_measurements", marker, measurement, df_marker))
     return datasets
+
+
+def representative_cells(df_ring: pd.DataFrame, df_cell: pd.DataFrame) -> dict:
+    """Per measurement/marker/condition: cell UIDs between the configured quantiles.
+
+    Cells are sorted by distance to the condition median (closest first).
+    """
+    q_low, q_high = cfg.REPRESENTATIVE_Q_LOW, cfg.REPRESENTATIVE_Q_HIGH
+    result = {"quantiles": {"low": float(q_low), "high": float(q_high)}}
+    for measurement in cfg.REPRESENTATIVE_MEASUREMENTS:
+        datasets = {}
+        if measurement in df_ring.columns:
+            datasets["gra"] = df_ring
+        elif measurement in df_cell.columns:
+            for marker in cfg.MARKERS:
+                datasets[marker] = cell_table_for_marker(df_cell, marker)
+        else:
+            logger(f"Representative measurement '{measurement}' not found, skipping.")
+            continue
+
+        result[measurement] = {}
+        for marker, df in datasets.items():
+            by_condition = {}
+            present = set(df["condition"])
+            conditions = [c for c in cfg.CONDITION_ORDER if c in present]
+            conditions += sorted(present - set(conditions))
+            for condition in conditions:
+                d = df.loc[df["condition"] == condition, ["cell_uid", measurement]]
+                d = d.dropna(subset=[measurement])
+                if not len(d):
+                    continue
+                values = d[measurement]
+                lo, hi = values.quantile([q_low, q_high])
+                median = values.median()
+                selected = d[values.between(lo, hi)].assign(
+                    dist=lambda x: (x[measurement] - median).abs()
+                )
+                selected = selected.sort_values("dist")
+                by_condition[condition] = {
+                    "range": [float(lo), float(hi)],
+                    "median": float(median),
+                    "n_cells": int(len(d)),
+                    "cell_uids": [str(u) for u in selected["cell_uid"]],
+                }
+                logger(
+                    f"Representative {measurement} ({marker}, {condition}): "
+                    f"{len(selected)}/{len(d)} cells in [{lo:.3g}, {hi:.3g}]"
+                )
+            result[measurement][marker] = by_condition
+    return result

@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+import numpy as np
 from utils import select_center_slice
 
 ######## Paths #########
@@ -12,7 +13,7 @@ MODELS_DIR = Path("/Users/icb_remote/Documents/JW/py/packages/gamgee/models/msam
 
 ######## Project variables #########
 RECOMPUTE_MASKS = False
-PROJECTION_FUNCTION = select_center_slice  # np.max  # np.mean, np.max, np.median
+PROJECTION_FUNCTION = np.max  # np.mean, np.max, np.median, select_center_slice
 MEMBRANE_THICKNESS = 0.8  # micrometers, for cell mask expansion
 PIXEL_SIZE = 6.5 / 63  # micrometers, for cell mask expansion
 DOG_SIGMA = 1.5  # PSF sigma in pixels, for DoG spot filter
@@ -35,7 +36,7 @@ CONDITION_ORDER = ["CTRL", "KD", "TMD"]
 COLOR_PALETTE = {
     "CTRL": "#878787",
     "KD": "#8a38a6",
-    "TMD": "#e66101",
+    "TMD": "#1b7837",
 }
 CELL_MEASUREMENTS = {
     "mean_ring_intensity": "Mean ring",
@@ -45,6 +46,13 @@ CELL_MEASUREMENTS = {
     "rel_mean_ring_intensity_to_center": "Ring / center",
     "rel_mean_ring_intensity_granule_over_cell_intensities": "Raw ring / NLS ring",
 }
+
+####### Representative images settings ############
+REPRESENTATIVE_MEASUREMENTS = ["pct_area"]
+REPRESENTATIVE_Q_LOW = 0.4
+REPRESENTATIVE_Q_HIGH = 0.6
+
+
 PAPER_STYLE = {
     "font.size": 6,  # default text
     "axes.titlesize": 8,  # subplot titles

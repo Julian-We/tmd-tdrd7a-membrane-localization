@@ -1,0 +1,41 @@
+quantiles:
+  low: 0.4
+  high: 0.6
+pct_area:
+  gra:
+    CTRL:
+      range:
+      - 0.8966371998068201
+      - 2.1459503635373016
+      median: 1.220472440944882
+      n_cells: 25
+      cell_uids:
+      - 99a72008
+      - 17bb1d16
+      - a309fda9
+      - 720bbc52
+      - 18c8c363
+    KD:
+      range:
+      - 3.3235518634145094
+      - 5.042694559063429
+      median: 4.377160700345712
+      n_cells: 24
+      cell_uids:
+      - 91ce8577
+      - fb816586
+      - 2de9a79d
+      - 919d64c6
+    TMD:
+      range:
+      - 9.654827513777894
+      - 15.303705842197218
+      median: 12.008115764838983
+      n_cells: 32
+      cell_uids:
+      - 26fb6d83
+      - eeb30bdd
+      - 28274f7f
+      - c7de26ba
+      - fca55987
+      - f8cf5db5

@@ -7,6 +7,27 @@ from skimage.measure import label, regionprops
 from tifffile import TiffFile
 from time import time
 import re
+from rich.progress import (
+    BarColumn,
+    MofNCompleteColumn,
+    Progress,
+    SpinnerColumn,
+    TextColumn,
+    TimeElapsedColumn,
+    TimeRemainingColumn,
+)
+
+
+def make_progress():
+    """Simple progress bar: spinner, description, bar, n/N, elapsed, ETA."""
+    return Progress(
+        SpinnerColumn(),
+        TextColumn("[bold blue]{task.description}"),
+        BarColumn(),
+        MofNCompleteColumn(),
+        TimeElapsedColumn(),
+        TimeRemainingColumn(),
+    )
 
 
 def lsm_pixel_size(path):

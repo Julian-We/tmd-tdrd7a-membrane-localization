@@ -1,838 +1,842 @@
-1796045989.6420019: Root directory: /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a
-1796045989.642009: Output directory: /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output
-1796045989.642724: Found 82 samples to process.
-1796045989.642729: Granule mask method: MAD
-1796045989.64273: Using precomputed masks for all samples.
-1796045990.322635: Processing sample: 6887d760__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-9_merged
-1796045990.322731: Assigned condition: KD
-1796045990.322998: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-9_merged.tif
-1796045990.326163: Projected image shape: (3, 300, 300)
-1796045990.327269: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/6887d760__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-9_merged/masks
-1796045990.335016: Cell mean NLS intensity (normalization factor): 311.0743
-1796045990.338758: gra: MAD spot threshold=9.487, raw spots detected=21
-1796045990.339978: gra: 1252 pixels above threshold within cell, 21 granules detected (cell 6887d760)
-1796045990.344765: dnd: MAD spot threshold=8.851, raw spots detected=20
-1796045990.345744: dnd: 237 pixels above threshold within cell, 18 granules detected (cell 6887d760)
-1796045990.368663: Processing sample: f8cf5db5__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-1
-1796045990.368671: Assigned condition: TMD
-1796045990.368772: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-1.tif
-1796045990.370522: Projected image shape: (2, 256, 256)
-1796045990.371433: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/f8cf5db5__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-1/masks
-1796045990.377511: Cell mean NLS intensity (normalization factor): 2600.1033
-1796045990.380215: gra: MAD spot threshold=14.874, raw spots detected=49
-1796045990.381202: gra: 1082 pixels above threshold within cell, 31 granules detected (cell f8cf5db5)
-1796045990.3842912: dnd: MAD spot threshold=0.000, raw spots detected=0
-1796045990.384941: dnd: 0 pixels above threshold within cell, 0 granules detected (cell f8cf5db5)
-1796045990.397602: Processing sample: f9512889__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-4
-1796045990.39761: Assigned condition: CTRL
-1796045990.397696: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-4.tif
-1796045990.399227: Projected image shape: (2, 256, 256)
-1796045990.399895: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/f9512889__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-4/masks
-1796045990.404901: Cell mean NLS intensity (normalization factor): 1158.9557
-1796045990.407593: gra: MAD spot threshold=14.378, raw spots detected=27
-1796045990.4082408: gra: 105 pixels above threshold within cell, 4 granules detected (cell f9512889)
-1796045990.410828: dnd: MAD spot threshold=0.000, raw spots detected=0
-1796045990.411307: dnd: 0 pixels above threshold within cell, 0 granules detected (cell f9512889)
-1796045990.42349: Processing sample: c7de26ba__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-12_merged
-1796045990.423497: Assigned condition: TMD
-1796045990.423591: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-12_merged.tif
-1796045990.42643: Projected image shape: (3, 300, 300)
-1796045990.427352: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/c7de26ba__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-12_merged/masks
-1796045990.434718: Cell mean NLS intensity (normalization factor): 811.7086
-1796045990.438184: gra: MAD spot threshold=7.782, raw spots detected=42
-1796045990.439487: gra: 886 pixels above threshold within cell, 40 granules detected (cell c7de26ba)
-1796045990.4442308: dnd: MAD spot threshold=8.489, raw spots detected=92
-1796045990.445798: dnd: 1987 pixels above threshold within cell, 90 granules detected (cell c7de26ba)
-1796045990.462626: Processing sample: b577bdad__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-7
-1796045990.462633: Assigned condition: TMD
-1796045990.462741: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-7.tif
-1796045990.464892: Projected image shape: (3, 256, 256)
-1796045990.4656918: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/b577bdad__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-7/masks
-1796045990.4713979: Cell mean NLS intensity (normalization factor): 2656.6521
-1796045990.474119: gra: MAD spot threshold=12.127, raw spots detected=33
-1796045990.475039: gra: 1078 pixels above threshold within cell, 33 granules detected (cell b577bdad)
-1796045990.478936: dnd: MAD spot threshold=13.598, raw spots detected=62
-1796045990.480074: dnd: 2293 pixels above threshold within cell, 62 granules detected (cell b577bdad)
-1796045990.493918: Processing sample: a309fda9__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-11_merged
-1796045990.493925: Assigned condition: CTRL
-1796045990.4940171: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-11_merged.tif
-1796045990.496827: Projected image shape: (3, 300, 300)
-1796045990.497857: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/a309fda9__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-11_merged/masks
-1796045990.5053241: Cell mean NLS intensity (normalization factor): 287.9588
-1796045990.508687: gra: MAD spot threshold=8.632, raw spots detected=38
-1796045990.50982: gra: 2400 pixels above threshold within cell, 38 granules detected (cell a309fda9)
-1796045990.514563: dnd: MAD spot threshold=7.850, raw spots detected=56
-1796045990.5158248: dnd: 1551 pixels above threshold within cell, 56 granules detected (cell a309fda9)
-1796045990.532095: Processing sample: c1b64987__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-8
-1796045990.5321028: Assigned condition: TMD
-1796045990.532202: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-8.tif
-1796045990.534386: Projected image shape: (3, 256, 256)
-1796045990.535199: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/c1b64987__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-8/masks
-1796045990.54097: Cell mean NLS intensity (normalization factor): 1483.3485
-1796045990.543576: gra: MAD spot threshold=12.521, raw spots detected=52
-1796045990.544817: gra: 3072 pixels above threshold within cell, 51 granules detected (cell c1b64987)
-1796045990.5489228: dnd: MAD spot threshold=11.462, raw spots detected=63
-1796045990.550129: dnd: 3176 pixels above threshold within cell, 62 granules detected (cell c1b64987)
-1796045990.564051: Processing sample: e893d0aa__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-14_merged
-1796045990.564058: Assigned condition: CTRL
-1796045990.5641541: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-14_merged.tif
-1796045990.566931: Projected image shape: (3, 300, 300)
-1796045990.567772: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/e893d0aa__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-14_merged/masks
-1796045990.574812: Cell mean NLS intensity (normalization factor): 240.4543
-1796045990.57827: gra: MAD spot threshold=8.272, raw spots detected=37
-1796045990.5793889: gra: 1840 pixels above threshold within cell, 37 granules detected (cell e893d0aa)
-1796045990.584123: dnd: MAD spot threshold=6.992, raw spots detected=25
-1796045990.585084: dnd: 543 pixels above threshold within cell, 25 granules detected (cell e893d0aa)
-1796045990.598707: Processing sample: de95cda7__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-3
-1796045990.598716: Assigned condition: TMD
-1796045990.5988228: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-3.tif
-1796045990.600953: Projected image shape: (3, 256, 256)
-1796045990.601655: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/de95cda7__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-3/masks
-1796045990.606994: Cell mean NLS intensity (normalization factor): 1136.9149
-1796045990.6096818: gra: MAD spot threshold=11.498, raw spots detected=24
-1796045990.610513: gra: 1250 pixels above threshold within cell, 23 granules detected (cell de95cda7)
-1796045990.614205: dnd: MAD spot threshold=9.403, raw spots detected=45
-1796045990.615201: dnd: 1665 pixels above threshold within cell, 45 granules detected (cell de95cda7)
-1796045990.628381: Processing sample: 43f56c82__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-10
-1796045990.6283882: Assigned condition: TMD
-1796045990.6284769: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-10.tif
-1796045990.630583: Projected image shape: (3, 256, 256)
-1796045990.631233: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/43f56c82__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-10/masks
-1796045990.636738: Cell mean NLS intensity (normalization factor): 1108.7111
-1796045990.639501: gra: MAD spot threshold=7.353, raw spots detected=46
-1796045990.6406348: gra: 1325 pixels above threshold within cell, 45 granules detected (cell 43f56c82)
-1796045990.644715: dnd: MAD spot threshold=7.945, raw spots detected=48
-1796045990.645747: dnd: 1992 pixels above threshold within cell, 48 granules detected (cell 43f56c82)
-1796045990.659487: Processing sample: 4860970e__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-7_merged
-1796045990.659494: Assigned condition: KD
-1796045990.65961: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-7_merged.tif
-1796045990.662397: Projected image shape: (3, 300, 300)
-1796045990.663289: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/4860970e__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-7_merged/masks
-1796045990.670849: Cell mean NLS intensity (normalization factor): 837.4439
-1796045990.67432: gra: MAD spot threshold=10.289, raw spots detected=17
-1796045990.675231: gra: 1008 pixels above threshold within cell, 17 granules detected (cell 4860970e)
-1796045990.679712: dnd: MAD spot threshold=8.969, raw spots detected=64
-1796045990.681049: dnd: 2600 pixels above threshold within cell, 64 granules detected (cell 4860970e)
-1796045990.697267: Processing sample: 09e02a4c__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-15_merged
-1796045990.6972742: Assigned condition: TMD
-1796045990.69737: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-15_merged.tif
-1796045990.700097: Projected image shape: (3, 300, 300)
-1796045990.700942: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/09e02a4c__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-15_merged/masks
-1796045990.70812: Cell mean NLS intensity (normalization factor): 308.3736
-1796045990.7115111: gra: MAD spot threshold=8.710, raw spots detected=24
-1796045990.7124841: gra: 1193 pixels above threshold within cell, 23 granules detected (cell 09e02a4c)
-1796045990.717055: dnd: MAD spot threshold=7.472, raw spots detected=21
-1796045990.717998: dnd: 950 pixels above threshold within cell, 20 granules detected (cell 09e02a4c)
-1796045990.733303: Processing sample: e31c05ae__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-15_merged
-1796045990.73331: Assigned condition: CTRL
-1796045990.7334101: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-15_merged.tif
-1796045990.7361789: Projected image shape: (3, 300, 300)
-1796045990.737081: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/e31c05ae__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-15_merged/masks
-1796045990.744399: Cell mean NLS intensity (normalization factor): 618.6842
-1796045990.747595: gra: MAD spot threshold=9.086, raw spots detected=42
-1796045990.7500238: gra: 2540 pixels above threshold within cell, 38 granules detected (cell e31c05ae)
-1796045990.754922: dnd: MAD spot threshold=9.000, raw spots detected=89
-1796045990.756452: dnd: 3086 pixels above threshold within cell, 86 granules detected (cell e31c05ae)
-1796045990.773196: Processing sample: 6001946c__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-11
-1796045990.7732038: Assigned condition: TMD
-1796045990.773314: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-11.tif
-1796045990.77546: Projected image shape: (3, 256, 256)
-1796045990.776151: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/6001946c__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-11/masks
-1796045990.7815292: Cell mean NLS intensity (normalization factor): 1084.2381
-1796045990.784152: gra: MAD spot threshold=8.233, raw spots detected=34
-1796045990.785056: gra: 1779 pixels above threshold within cell, 31 granules detected (cell 6001946c)
-1796045990.788668: dnd: MAD spot threshold=8.490, raw spots detected=44
-1796045990.789633: dnd: 2497 pixels above threshold within cell, 39 granules detected (cell 6001946c)
-1796045990.803087: Processing sample: 738f2226__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-12_merged
-1796045990.803093: Assigned condition: CTRL
-1796045990.80318: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-12_merged.tif
-1796045990.805957: Projected image shape: (3, 300, 300)
-1796045990.8068092: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/738f2226__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-12_merged/masks
-1796045990.8139799: Cell mean NLS intensity (normalization factor): 246.0554
-1796045990.817417: gra: MAD spot threshold=9.230, raw spots detected=35
-1796045990.818451: gra: 2106 pixels above threshold within cell, 28 granules detected (cell 738f2226)
-1796045990.822898: dnd: MAD spot threshold=7.885, raw spots detected=36
-1796045990.823908: dnd: 1124 pixels above threshold within cell, 29 granules detected (cell 738f2226)
-1796045990.839756: Processing sample: 919d64c6__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-4
-1796045990.839763: Assigned condition: KD
-1796045990.8398669: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-4.tif
-1796045990.8419871: Projected image shape: (3, 256, 256)
-1796045990.8426769: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/919d64c6__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-4/masks
-1796045990.848243: Cell mean NLS intensity (normalization factor): 473.1486
-1796045990.850722: gra: MAD spot threshold=8.123, raw spots detected=32
-1796045990.851736: gra: 1588 pixels above threshold within cell, 29 granules detected (cell 919d64c6)
-1796045990.855428: dnd: MAD spot threshold=8.640, raw spots detected=48
-1796045990.856446: dnd: 1743 pixels above threshold within cell, 47 granules detected (cell 919d64c6)
-1796045990.8696802: Processing sample: bc380684__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-9
-1796045990.869688: Assigned condition: TMD
-1796045990.869778: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-9.tif
-1796045990.8718772: Projected image shape: (3, 256, 256)
-1796045990.872654: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/bc380684__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-9/masks
-1796045990.878151: Cell mean NLS intensity (normalization factor): 1366.7683
-1796045990.8806841: gra: MAD spot threshold=16.309, raw spots detected=42
-1796045990.881599: gra: 1293 pixels above threshold within cell, 33 granules detected (cell bc380684)
-1796045990.8853052: dnd: MAD spot threshold=13.626, raw spots detected=68
-1796045990.8864372: dnd: 1992 pixels above threshold within cell, 61 granules detected (cell bc380684)
-1796045990.900058: Processing sample: 91ce8577__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-3
-1796045990.900065: Assigned condition: KD
-1796045990.900158: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-3.tif
-1796045990.902269: Projected image shape: (3, 256, 256)
-1796045990.902997: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/91ce8577__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-3/masks
-1796045990.908585: Cell mean NLS intensity (normalization factor): 1908.1116
-1796045990.911028: gra: MAD spot threshold=14.563, raw spots detected=36
-1796045990.911911: gra: 1120 pixels above threshold within cell, 31 granules detected (cell 91ce8577)
-1796045990.9155169: dnd: MAD spot threshold=12.778, raw spots detected=67
-1796045990.9166532: dnd: 2232 pixels above threshold within cell, 61 granules detected (cell 91ce8577)
-1796045990.930239: Processing sample: 412cd431__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-8_merged
-1796045990.9302459: Assigned condition: KD
-1796045990.9303381: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-8_merged.tif
-1796045990.933158: Projected image shape: (3, 300, 300)
-1796045990.933963: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/412cd431__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-8_merged/masks
-1796045990.941275: Cell mean NLS intensity (normalization factor): 619.6673
-1796045990.9446678: gra: MAD spot threshold=10.009, raw spots detected=10
-1796045990.945625: gra: 272 pixels above threshold within cell, 10 granules detected (cell 412cd431)
-1796045990.9499688: dnd: MAD spot threshold=8.891, raw spots detected=45
-1796045990.951102: dnd: 1492 pixels above threshold within cell, 44 granules detected (cell 412cd431)
-1796045990.966846: Processing sample: f50055ef__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-1
-1796045990.9668539: Assigned condition: CTRL
-1796045990.9669461: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-1.tif
-1796045990.9685: Projected image shape: (2, 256, 256)
-1796045990.969279: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/f50055ef__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-1/masks
-1796045990.9749482: Cell mean NLS intensity (normalization factor): 6528.2812
-1796045990.977603: gra: MAD spot threshold=13.934, raw spots detected=30
-1796045990.978494: gra: 1897 pixels above threshold within cell, 30 granules detected (cell f50055ef)
-1796045990.9814909: dnd: MAD spot threshold=0.000, raw spots detected=0
-1796045990.9820008: dnd: 0 pixels above threshold within cell, 0 granules detected (cell f50055ef)
-1796045990.994061: Processing sample: f7d023ac__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-2_merged
-1796045990.994067: Assigned condition: KD
-1796045990.9941592: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-2_merged.tif
-1796045990.996935: Projected image shape: (3, 300, 300)
-1796045990.997874: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/f7d023ac__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-2_merged/masks
-1796045991.005376: Cell mean NLS intensity (normalization factor): 249.7056
-1796045991.0088131: gra: MAD spot threshold=10.517, raw spots detected=31
-1796045991.0098891: gra: 2607 pixels above threshold within cell, 31 granules detected (cell f7d023ac)
-1796045991.014462: dnd: MAD spot threshold=7.949, raw spots detected=41
-1796045991.01558: dnd: 1129 pixels above threshold within cell, 41 granules detected (cell f7d023ac)
-1796045991.031258: Processing sample: 2de9a79d__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-4_merged
-1796045991.031266: Assigned condition: KD
-1796045991.0313652: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-4_merged.tif
-1796045991.0341399: Projected image shape: (3, 300, 300)
-1796045991.034982: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/2de9a79d__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-4_merged/masks
-1796045991.0422132: Cell mean NLS intensity (normalization factor): 297.9778
-1796045991.04545: gra: MAD spot threshold=7.247, raw spots detected=32
-1796045991.0466108: gra: 1222 pixels above threshold within cell, 32 granules detected (cell 2de9a79d)
-1796045991.051456: dnd: MAD spot threshold=6.646, raw spots detected=14
-1796045991.052311: dnd: 558 pixels above threshold within cell, 14 granules detected (cell 2de9a79d)
-1796045991.067557: Processing sample: a547158e__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_Tdrd7a-KD-2
-1796045991.067564: Assigned condition: KD
-1796045991.0676649: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_Tdrd7a-KD-2.tif
-1796045991.069205: Projected image shape: (2, 256, 256)
-1796045991.069979: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/a547158e__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_Tdrd7a-KD-2/masks
-1796045991.0756018: Cell mean NLS intensity (normalization factor): 775.1376
-1796045991.0783339: gra: MAD spot threshold=8.795, raw spots detected=42
-1796045991.0793211: gra: 1447 pixels above threshold within cell, 42 granules detected (cell a547158e)
-1796045991.0825: dnd: MAD spot threshold=0.000, raw spots detected=0
-1796045991.083025: dnd: 0 pixels above threshold within cell, 0 granules detected (cell a547158e)
-1796045991.095071: Processing sample: 14c6105c__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-3_merged
-1796045991.095078: Assigned condition: KD
-1796045991.095178: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-3_merged.tif
-1796045991.097944: Projected image shape: (3, 300, 300)
-1796045991.09888: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/14c6105c__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-3_merged/masks
-1796045991.1060522: Cell mean NLS intensity (normalization factor): 253.2085
-1796045991.109349: gra: MAD spot threshold=10.368, raw spots detected=43
-1796045991.110433: gra: 1706 pixels above threshold within cell, 33 granules detected (cell 14c6105c)
-1796045991.115403: dnd: MAD spot threshold=8.392, raw spots detected=39
-1796045991.1163678: dnd: 519 pixels above threshold within cell, 24 granules detected (cell 14c6105c)
-1796045991.132128: Processing sample: bce9b93d__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-13
-1796045991.1321359: Assigned condition: TMD
-1796045991.132234: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-13.tif
-1796045991.1343439: Projected image shape: (3, 256, 256)
-1796045991.135092: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/bce9b93d__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-13/masks
-1796045991.14081: Cell mean NLS intensity (normalization factor): 869.2249
-1796045991.143471: gra: MAD spot threshold=9.822, raw spots detected=42
-1796045991.144581: gra: 2063 pixels above threshold within cell, 41 granules detected (cell bce9b93d)
-1796045991.1484659: dnd: MAD spot threshold=8.939, raw spots detected=58
-1796045991.149589: dnd: 2882 pixels above threshold within cell, 57 granules detected (cell bce9b93d)
-1796045991.163048: Processing sample: fd8e552b__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-5
-1796045991.1630552: Assigned condition: TMD
-1796045991.163147: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-5.tif
-1796045991.165229: Projected image shape: (3, 256, 256)
-1796045991.166006: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/fd8e552b__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-5/masks
-1796045991.171525: Cell mean NLS intensity (normalization factor): 5022.3595
-1796045991.174237: gra: MAD spot threshold=16.258, raw spots detected=52
-1796045991.175311: gra: 2215 pixels above threshold within cell, 49 granules detected (cell fd8e552b)
-1796045991.1791942: dnd: MAD spot threshold=19.382, raw spots detected=76
-1796045991.1805792: dnd: 3926 pixels above threshold within cell, 74 granules detected (cell fd8e552b)
-1796045991.194695: Processing sample: 4931b86a__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-1_merged
-1796045991.194703: Assigned condition: CTRL
-1796045991.194786: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-1_merged.tif
-1796045991.197547: Projected image shape: (3, 300, 300)
-1796045991.198472: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/4931b86a__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-1_merged/masks
-1796045991.2056372: Cell mean NLS intensity (normalization factor): 279.4950
-1796045991.209051: gra: MAD spot threshold=12.874, raw spots detected=37
-1796045991.2101812: gra: 3057 pixels above threshold within cell, 35 granules detected (cell 4931b86a)
-1796045991.214912: dnd: MAD spot threshold=8.630, raw spots detected=36
-1796045991.21599: dnd: 1741 pixels above threshold within cell, 36 granules detected (cell 4931b86a)
-1796045991.23179: Processing sample: 316e3044__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-14_merged
-1796045991.231798: Assigned condition: TMD
-1796045991.231893: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-14_merged.tif
-1796045991.2346299: Projected image shape: (3, 300, 300)
-1796045991.235457: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/316e3044__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-14_merged/masks
-1796045991.242584: Cell mean NLS intensity (normalization factor): 282.2837
-1796045991.246138: gra: MAD spot threshold=9.537, raw spots detected=23
-1796045991.247094: gra: 1151 pixels above threshold within cell, 23 granules detected (cell 316e3044)
-1796045991.25173: dnd: MAD spot threshold=7.547, raw spots detected=33
-1796045991.252768: dnd: 1134 pixels above threshold within cell, 33 granules detected (cell 316e3044)
-1796045991.26822: Processing sample: 0c18c605__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-6
-1796045991.268227: Assigned condition: CTRL
-1796045991.268327: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-6.tif
-1796045991.2704551: Projected image shape: (3, 256, 256)
-1796045991.271211: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/0c18c605__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-6/masks
-1796045991.276791: Cell mean NLS intensity (normalization factor): 1654.9071
-1796045991.27944: gra: MAD spot threshold=18.504, raw spots detected=45
-1796045991.280438: gra: 2353 pixels above threshold within cell, 41 granules detected (cell 0c18c605)
-1796045991.284443: dnd: MAD spot threshold=13.737, raw spots detected=66
-1796045991.285749: dnd: 2891 pixels above threshold within cell, 65 granules detected (cell 0c18c605)
-1796045991.299325: Processing sample: 561226e3__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-3
-1796045991.2993321: Assigned condition: CTRL
-1796045991.299423: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-3.tif
-1796045991.3009331: Projected image shape: (2, 256, 256)
-1796045991.301698: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/561226e3__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-3/masks
-1796045991.307274: Cell mean NLS intensity (normalization factor): 3007.1810
-1796045991.309916: gra: MAD spot threshold=8.395, raw spots detected=72
-1796045991.311187: gra: 3105 pixels above threshold within cell, 72 granules detected (cell 561226e3)
-1796045991.314917: dnd: MAD spot threshold=0.000, raw spots detected=0
-1796045991.315437: dnd: 0 pixels above threshold within cell, 0 granules detected (cell 561226e3)
-1796045991.32873: Processing sample: b95950d6__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-3
-1796045991.328737: Assigned condition: CTRL
-1796045991.3288572: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-3.tif
-1796045991.330944: Projected image shape: (3, 256, 256)
-1796045991.33163: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/b95950d6__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-3/masks
-1796045991.336978: Cell mean NLS intensity (normalization factor): 2610.4762
-1796045991.339674: gra: MAD spot threshold=14.557, raw spots detected=27
-1796045991.34055: gra: 1933 pixels above threshold within cell, 27 granules detected (cell b95950d6)
-1796045991.343959: dnd: MAD spot threshold=13.691, raw spots detected=52
-1796045991.345044: dnd: 2782 pixels above threshold within cell, 52 granules detected (cell b95950d6)
-1796045991.358361: Processing sample: 26fb6d83__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-3_merged
-1796045991.358368: Assigned condition: TMD
-1796045991.3584461: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-3_merged.tif
-1796045991.3612092: Projected image shape: (3, 300, 300)
-1796045991.3620758: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/26fb6d83__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-3_merged/masks
-1796045991.369111: Cell mean NLS intensity (normalization factor): 420.0280
-1796045991.372469: gra: MAD spot threshold=7.933, raw spots detected=39
-1796045991.373569: gra: 707 pixels above threshold within cell, 39 granules detected (cell 26fb6d83)
-1796045991.378329: dnd: MAD spot threshold=8.337, raw spots detected=84
-1796045991.379924: dnd: 1973 pixels above threshold within cell, 84 granules detected (cell 26fb6d83)
-1796045991.396445: Processing sample: 72ef7cac__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-15_merged
-1796045991.3964522: Assigned condition: KD
-1796045991.396543: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-15_merged.tif
-1796045991.3992808: Projected image shape: (3, 300, 300)
-1796045991.400121: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/72ef7cac__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-15_merged/masks
-1796045991.4071481: Cell mean NLS intensity (normalization factor): 542.7799
-1796045991.41062: gra: MAD spot threshold=8.994, raw spots detected=41
-1796045991.4117608: gra: 2763 pixels above threshold within cell, 37 granules detected (cell 72ef7cac)
-1796045991.416401: dnd: MAD spot threshold=8.025, raw spots detected=64
-1796045991.417713: dnd: 1949 pixels above threshold within cell, 63 granules detected (cell 72ef7cac)
-1796045991.4340658: Processing sample: eeb30bdd__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-10_merged
-1796045991.4340742: Assigned condition: TMD
-1796045991.434171: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-10_merged.tif
-1796045991.4369721: Projected image shape: (3, 300, 300)
-1796045991.4378262: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/eeb30bdd__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-10_merged/masks
-1796045991.445075: Cell mean NLS intensity (normalization factor): 1992.5308
-1796045991.448483: gra: MAD spot threshold=10.401, raw spots detected=58
-1796045991.4497862: gra: 1661 pixels above threshold within cell, 58 granules detected (cell eeb30bdd)
-1796045991.455103: dnd: MAD spot threshold=9.328, raw spots detected=108
-1796045991.456838: dnd: 4653 pixels above threshold within cell, 108 granules detected (cell eeb30bdd)
-1796045991.473831: Processing sample: 17bb1d16__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-5
-1796045991.473838: Assigned condition: CTRL
-1796045991.4739351: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-5.tif
-1796045991.4760451: Projected image shape: (3, 256, 256)
-1796045991.4768279: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/17bb1d16__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-5/masks
-1796045991.4824262: Cell mean NLS intensity (normalization factor): 375.3753
-1796045991.48507: gra: MAD spot threshold=8.505, raw spots detected=37
-1796045991.486176: gra: 2596 pixels above threshold within cell, 37 granules detected (cell 17bb1d16)
-1796045991.489986: dnd: MAD spot threshold=8.974, raw spots detected=53
-1796045991.491063: dnd: 2268 pixels above threshold within cell, 53 granules detected (cell 17bb1d16)
-1796045991.50442: Processing sample: ad9818d3__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-7_merged
-1796045991.5044281: Assigned condition: TMD
-1796045991.5045109: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-7_merged.tif
-1796045991.507272: Projected image shape: (3, 300, 300)
-1796045991.508076: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/ad9818d3__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-7_merged/masks
-1796045991.515071: Cell mean NLS intensity (normalization factor): 426.1507
-1796045991.518247: gra: MAD spot threshold=7.947, raw spots detected=9
-1796045991.5190442: gra: 250 pixels above threshold within cell, 7 granules detected (cell ad9818d3)
-1796045991.523597: dnd: MAD spot threshold=7.251, raw spots detected=43
-1796045991.524698: dnd: 791 pixels above threshold within cell, 43 granules detected (cell ad9818d3)
-1796045991.540403: Processing sample: 87b45953__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_Tdrd7a-KD-1
-1796045991.540411: Assigned condition: KD
-1796045991.5405009: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_Tdrd7a-KD-1.tif
-1796045991.542005: Projected image shape: (2, 256, 256)
-1796045991.542774: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/87b45953__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_Tdrd7a-KD-1/masks
-1796045991.548364: Cell mean NLS intensity (normalization factor): 5713.6168
-1796045991.550833: gra: MAD spot threshold=11.657, raw spots detected=75
-1796045991.552026: gra: 1832 pixels above threshold within cell, 65 granules detected (cell 87b45953)
-1796045991.555603: dnd: MAD spot threshold=0.000, raw spots detected=0
-1796045991.55614: dnd: 0 pixels above threshold within cell, 0 granules detected (cell 87b45953)
-1796045991.568157: Processing sample: 05d5685f__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-10_merged
-1796045991.568164: Assigned condition: CTRL
-1796045991.568251: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-10_merged.tif
-1796045991.571031: Projected image shape: (3, 300, 300)
-1796045991.571917: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/05d5685f__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-10_merged/masks
-1796045991.5791051: Cell mean NLS intensity (normalization factor): 764.5624
-1796045991.582585: gra: MAD spot threshold=9.889, raw spots detected=33
-1796045991.583783: gra: 2230 pixels above threshold within cell, 33 granules detected (cell 05d5685f)
-1796045991.588691: dnd: MAD spot threshold=8.996, raw spots detected=54
-1796045991.589959: dnd: 2593 pixels above threshold within cell, 54 granules detected (cell 05d5685f)
-1796045991.605883: Processing sample: dbc85d83__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-1
-1796045991.605891: Assigned condition: KD
-1796045991.60598: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-1.tif
-1796045991.608074: Projected image shape: (3, 256, 256)
-1796045991.608751: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/dbc85d83__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-1/masks
-1796045991.6142159: Cell mean NLS intensity (normalization factor): 1063.4613
-1796045991.616875: gra: MAD spot threshold=12.169, raw spots detected=35
-1796045991.6177301: gra: 1006 pixels above threshold within cell, 27 granules detected (cell dbc85d83)
-1796045991.621378: dnd: MAD spot threshold=10.643, raw spots detected=58
-1796045991.6223402: dnd: 1531 pixels above threshold within cell, 42 granules detected (cell dbc85d83)
-1796045991.636837: Processing sample: c0a4ce0f__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-1
-1796045991.636845: Assigned condition: CTRL
-1796045991.6369438: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-1.tif
-1796045991.639043: Projected image shape: (3, 256, 256)
-1796045991.6397839: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/c0a4ce0f__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-1/masks
-1796045991.645314: Cell mean NLS intensity (normalization factor): 2422.4416
-1796045991.648051: gra: MAD spot threshold=12.657, raw spots detected=45
-1796045991.649089: gra: 2028 pixels above threshold within cell, 45 granules detected (cell c0a4ce0f)
-1796045991.653114: dnd: MAD spot threshold=11.274, raw spots detected=76
-1796045991.654381: dnd: 2991 pixels above threshold within cell, 75 granules detected (cell c0a4ce0f)
-1796045991.668571: Processing sample: b1fce3da__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-10_merged
-1796045991.6685781: Assigned condition: KD
-1796045991.668682: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-10_merged.tif
-1796045991.671485: Projected image shape: (3, 300, 300)
-1796045991.672322: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/b1fce3da__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-10_merged/masks
-1796045991.6792378: Cell mean NLS intensity (normalization factor): 1532.3503
-1796045991.682828: gra: MAD spot threshold=9.612, raw spots detected=23
-1796045991.6839309: gra: 552 pixels above threshold within cell, 20 granules detected (cell b1fce3da)
-1796045991.688443: dnd: MAD spot threshold=8.754, raw spots detected=66
-1796045991.689801: dnd: 3535 pixels above threshold within cell, 65 granules detected (cell b1fce3da)
-1796045991.7059221: Processing sample: e9400432__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-14_merged
-1796045991.705929: Assigned condition: KD
-1796045991.706017: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-14_merged.tif
-1796045991.708776: Projected image shape: (3, 300, 300)
-1796045991.709607: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/e9400432__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-14_merged/masks
-1796045991.7168481: Cell mean NLS intensity (normalization factor): 301.5999
-1796045991.7202601: gra: MAD spot threshold=10.702, raw spots detected=27
-1796045991.7212942: gra: 1234 pixels above threshold within cell, 26 granules detected (cell e9400432)
-1796045991.725968: dnd: MAD spot threshold=6.914, raw spots detected=9
-1796045991.7268338: dnd: 293 pixels above threshold within cell, 9 granules detected (cell e9400432)
-1796045991.740413: Processing sample: d4d6a566__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-2
-1796045991.740421: Assigned condition: KD
-1796045991.7405078: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-2.tif
-1796045991.74262: Projected image shape: (3, 256, 256)
-1796045991.7433128: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/d4d6a566__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-2/masks
-1796045991.7489002: Cell mean NLS intensity (normalization factor): 847.1882
-1796045991.751543: gra: MAD spot threshold=13.476, raw spots detected=34
-1796045991.7523358: gra: 888 pixels above threshold within cell, 19 granules detected (cell d4d6a566)
-1796045991.755598: dnd: MAD spot threshold=10.486, raw spots detected=28
-1796045991.7563672: dnd: 667 pixels above threshold within cell, 21 granules detected (cell d4d6a566)
-1796045991.769103: Processing sample: 0f426844__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-1_merged
-1796045991.7691112: Assigned condition: TMD
-1796045991.769217: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-1_merged.tif
-1796045991.7720058: Projected image shape: (3, 300, 300)
-1796045991.7728362: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/0f426844__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-1_merged/masks
-1796045991.780512: Cell mean NLS intensity (normalization factor): 266.1722
-1796045991.784172: gra: MAD spot threshold=9.030, raw spots detected=13
-1796045991.78511: gra: 687 pixels above threshold within cell, 13 granules detected (cell 0f426844)
-1796045991.7894678: dnd: MAD spot threshold=6.689, raw spots detected=6
-1796045991.790215: dnd: 65 pixels above threshold within cell, 5 granules detected (cell 0f426844)
-1796045991.805557: Processing sample: 7efdedf0__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-6_merged
-1796045991.805564: Assigned condition: CTRL
-1796045991.805672: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-6_merged.tif
-1796045991.808535: Projected image shape: (3, 300, 300)
-1796045991.809397: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/7efdedf0__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-6_merged/masks
-1796045991.816689: Cell mean NLS intensity (normalization factor): 221.3672
-1796045991.820446: gra: MAD spot threshold=7.751, raw spots detected=34
-1796045991.821544: gra: 1897 pixels above threshold within cell, 33 granules detected (cell 7efdedf0)
-1796045991.8265269: dnd: MAD spot threshold=7.325, raw spots detected=32
-1796045991.8275242: dnd: 972 pixels above threshold within cell, 31 granules detected (cell 7efdedf0)
-1796045991.8432262: Processing sample: efec9088__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-2_merged
-1796045991.843234: Assigned condition: CTRL
-1796045991.843327: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-2_merged.tif
-1796045991.846126: Projected image shape: (3, 300, 300)
-1796045991.84699: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/efec9088__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-2_merged/masks
-1796045991.854218: Cell mean NLS intensity (normalization factor): 464.7956
-1796045991.857598: gra: MAD spot threshold=12.174, raw spots detected=22
-1796045991.858588: gra: 1943 pixels above threshold within cell, 22 granules detected (cell efec9088)
-1796045991.862995: dnd: MAD spot threshold=8.331, raw spots detected=31
-1796045991.864021: dnd: 1591 pixels above threshold within cell, 31 granules detected (cell efec9088)
-1796045991.879589: Processing sample: c24ed266__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-2
-1796045991.879596: Assigned condition: CTRL
-1796045991.879692: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-2.tif
-1796045991.881206: Projected image shape: (2, 256, 256)
-1796045991.882074: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/c24ed266__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-2/masks
-1796045991.887677: Cell mean NLS intensity (normalization factor): 5979.5972
-1796045991.890193: gra: MAD spot threshold=11.807, raw spots detected=84
-1796045991.891721: gra: 3835 pixels above threshold within cell, 84 granules detected (cell c24ed266)
-1796045991.895665: dnd: MAD spot threshold=0.000, raw spots detected=0
-1796045991.89621: dnd: 0 pixels above threshold within cell, 0 granules detected (cell c24ed266)
-1796045991.908344: Processing sample: fca55987__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-11_merged
-1796045991.908351: Assigned condition: TMD
-1796045991.908447: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-11_merged.tif
-1796045991.911211: Projected image shape: (3, 300, 300)
-1796045991.912075: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/fca55987__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-11_merged/masks
-1796045991.919282: Cell mean NLS intensity (normalization factor): 1516.3328
-1796045991.922476: gra: MAD spot threshold=10.866, raw spots detected=37
-1796045991.923585: gra: 1218 pixels above threshold within cell, 37 granules detected (cell fca55987)
-1796045991.9283159: dnd: MAD spot threshold=9.478, raw spots detected=97
-1796045991.931147: dnd: 3251 pixels above threshold within cell, 96 granules detected (cell fca55987)
-1796045991.947911: Processing sample: c64405e8__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-6
-1796045991.9479191: Assigned condition: KD
-1796045991.94802: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-6.tif
-1796045991.950125: Projected image shape: (3, 256, 256)
-1796045991.950811: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/c64405e8__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-6/masks
-1796045991.956467: Cell mean NLS intensity (normalization factor): 864.4838
-1796045991.959081: gra: MAD spot threshold=8.835, raw spots detected=33
-1796045991.960094: gra: 1134 pixels above threshold within cell, 31 granules detected (cell c64405e8)
-1796045991.9640892: dnd: MAD spot threshold=8.867, raw spots detected=36
-1796045991.9650712: dnd: 1491 pixels above threshold within cell, 36 granules detected (cell c64405e8)
-1796045991.979274: Processing sample: 03a96844__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-2_merged
-1796045991.9792829: Assigned condition: TMD
-1796045991.979436: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-2_merged.tif
-1796045991.982464: Projected image shape: (3, 300, 300)
-1796045991.983362: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/03a96844__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-2_merged/masks
-1796045991.990645: Cell mean NLS intensity (normalization factor): 246.1233
-1796045991.9940312: gra: MAD spot threshold=10.399, raw spots detected=20
-1796045991.994981: gra: 806 pixels above threshold within cell, 15 granules detected (cell 03a96844)
-1796045991.9996438: dnd: MAD spot threshold=7.229, raw spots detected=17
-1796045992.0005372: dnd: 326 pixels above threshold within cell, 16 granules detected (cell 03a96844)
-1796045992.0163488: Processing sample: 2ae2e8e2__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-7
-1796045992.0163572: Assigned condition: KD
-1796045992.016468: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-7.tif
-1796045992.018464: Projected image shape: (3, 256, 256)
-1796045992.019317: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/2ae2e8e2__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-7/masks
-1796045992.0250099: Cell mean NLS intensity (normalization factor): 861.6851
-1796045992.027681: gra: MAD spot threshold=9.679, raw spots detected=44
-1796045992.028704: gra: 1673 pixels above threshold within cell, 42 granules detected (cell 2ae2e8e2)
-1796045992.032694: dnd: MAD spot threshold=8.875, raw spots detected=47
-1796045992.033891: dnd: 1945 pixels above threshold within cell, 47 granules detected (cell 2ae2e8e2)
-1796045992.047455: Processing sample: bb286814__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-6_merged
-1796045992.047462: Assigned condition: KD
-1796045992.0475771: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-6_merged.tif
-1796045992.0504582: Projected image shape: (3, 300, 300)
-1796045992.051431: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/bb286814__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-6_merged/masks
-1796045992.0589728: Cell mean NLS intensity (normalization factor): 260.1314
-1796045992.0625: gra: MAD spot threshold=7.148, raw spots detected=17
-1796045992.063484: gra: 965 pixels above threshold within cell, 17 granules detected (cell bb286814)
-1796045992.067872: dnd: MAD spot threshold=6.664, raw spots detected=8
-1796045992.068692: dnd: 159 pixels above threshold within cell, 8 granules detected (cell bb286814)
-1796045992.0841768: Processing sample: 05ae5453__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-5_merged
-1796045992.0841842: Assigned condition: TMD
-1796045992.084309: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-5_merged.tif
-1796045992.087147: Projected image shape: (3, 300, 300)
-1796045992.0881128: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/05ae5453__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-5_merged/masks
-1796045992.095477: Cell mean NLS intensity (normalization factor): 461.0453
-1796045992.0990121: gra: MAD spot threshold=7.430, raw spots detected=27
-1796045992.100051: gra: 897 pixels above threshold within cell, 26 granules detected (cell 05ae5453)
-1796045992.1048589: dnd: MAD spot threshold=7.433, raw spots detected=48
-1796045992.10607: dnd: 1033 pixels above threshold within cell, 48 granules detected (cell 05ae5453)
-1796045992.122199: Processing sample: 99a72008__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-2
-1796045992.122207: Assigned condition: CTRL
-1796045992.122307: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-2.tif
-1796045992.12448: Projected image shape: (3, 256, 256)
-1796045992.125257: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/99a72008__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-2/masks
-1796045992.13089: Cell mean NLS intensity (normalization factor): 1055.7966
-1796045992.133591: gra: MAD spot threshold=10.019, raw spots detected=33
-1796045992.1345432: gra: 1664 pixels above threshold within cell, 33 granules detected (cell 99a72008)
-1796045992.138208: dnd: MAD spot threshold=10.146, raw spots detected=58
-1796045992.13946: dnd: 2172 pixels above threshold within cell, 58 granules detected (cell 99a72008)
-1796045992.1531782: Processing sample: e73524af__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-12
-1796045992.1531851: Assigned condition: TMD
-1796045992.153285: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-12.tif
-1796045992.155414: Projected image shape: (3, 256, 256)
-1796045992.15615: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/e73524af__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-12/masks
-1796045992.161713: Cell mean NLS intensity (normalization factor): 1212.4876
-1796045992.164314: gra: MAD spot threshold=8.923, raw spots detected=59
-1796045992.165461: gra: 2702 pixels above threshold within cell, 58 granules detected (cell e73524af)
-1796045992.169609: dnd: MAD spot threshold=8.859, raw spots detected=68
-1796045992.170899: dnd: 3367 pixels above threshold within cell, 68 granules detected (cell e73524af)
-1796045992.184725: Processing sample: f7b7fdc8__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-13_merged
-1796045992.184732: Assigned condition: KD
-1796045992.1848252: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-13_merged.tif
-1796045992.187629: Projected image shape: (3, 300, 300)
-1796045992.18848: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/f7b7fdc8__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-13_merged/masks
-1796045992.1955998: Cell mean NLS intensity (normalization factor): 256.2415
-1796045992.199025: gra: MAD spot threshold=9.925, raw spots detected=19
-1796045992.199946: gra: 703 pixels above threshold within cell, 18 granules detected (cell f7b7fdc8)
-1796045992.2045429: dnd: MAD spot threshold=6.914, raw spots detected=14
-1796045992.205415: dnd: 341 pixels above threshold within cell, 14 granules detected (cell f7b7fdc8)
-1796045992.220596: Processing sample: fb816586__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-11_merged
-1796045992.220603: Assigned condition: KD
-1796045992.2207181: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-11_merged.tif
-1796045992.223503: Projected image shape: (3, 300, 300)
-1796045992.2244601: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/fb816586__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-11_merged/masks
-1796045992.2314692: Cell mean NLS intensity (normalization factor): 289.8787
-1796045992.235023: gra: MAD spot threshold=7.975, raw spots detected=26
-1796045992.2360902: gra: 1732 pixels above threshold within cell, 26 granules detected (cell fb816586)
-1796045992.240882: dnd: MAD spot threshold=7.239, raw spots detected=32
-1796045992.242059: dnd: 1050 pixels above threshold within cell, 32 granules detected (cell fb816586)
-1796045992.257754: Processing sample: 91a87aab__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-7_merged
-1796045992.257761: Assigned condition: CTRL
-1796045992.2578628: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-7_merged.tif
-1796045992.26065: Projected image shape: (3, 300, 300)
-1796045992.261599: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/91a87aab__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-7_merged/masks
-1796045992.268794: Cell mean NLS intensity (normalization factor): 380.1315
-1796045992.272151: gra: MAD spot threshold=10.035, raw spots detected=36
-1796045992.2731562: gra: 1625 pixels above threshold within cell, 26 granules detected (cell 91a87aab)
-1796045992.2775009: dnd: MAD spot threshold=8.077, raw spots detected=45
-1796045992.278613: dnd: 1401 pixels above threshold within cell, 40 granules detected (cell 91a87aab)
-1796045992.294872: Processing sample: 5bb0296f__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-5_merged
-1796045992.294879: Assigned condition: KD
-1796045992.294985: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-5_merged.tif
-1796045992.297764: Projected image shape: (3, 300, 300)
-1796045992.298607: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/5bb0296f__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-5_merged/masks
-1796045992.3057332: Cell mean NLS intensity (normalization factor): 211.8519
-1796045992.3092532: gra: MAD spot threshold=10.083, raw spots detected=24
-1796045992.310223: gra: 1165 pixels above threshold within cell, 20 granules detected (cell 5bb0296f)
-1796045992.314922: dnd: MAD spot threshold=7.111, raw spots detected=16
-1796045992.3158011: dnd: 541 pixels above threshold within cell, 15 granules detected (cell 5bb0296f)
-1796045992.328995: Processing sample: ff613831__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-4_merged
-1796045992.329002: Assigned condition: CTRL
-1796045992.329109: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-4_merged.tif
-1796045992.331918: Projected image shape: (3, 300, 300)
-1796045992.33269: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/ff613831__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-4_merged/masks
-1796045992.339809: Cell mean NLS intensity (normalization factor): 219.1143
-1796045992.343102: gra: MAD spot threshold=6.453, raw spots detected=44
-1796045992.344436: gra: 2439 pixels above threshold within cell, 44 granules detected (cell ff613831)
-1796045992.349241: dnd: MAD spot threshold=6.870, raw spots detected=28
-1796045992.350237: dnd: 758 pixels above threshold within cell, 28 granules detected (cell ff613831)
-1796045992.3656142: Processing sample: 1dd56d8b__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-8_merged
-1796045992.365621: Assigned condition: CTRL
-1796045992.365717: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-8_merged.tif
-1796045992.368469: Projected image shape: (3, 300, 300)
-1796045992.369238: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/1dd56d8b__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-8_merged/masks
-1796045992.376224: Cell mean NLS intensity (normalization factor): 209.1815
-1796045992.37967: gra: MAD spot threshold=7.147, raw spots detected=36
-1796045992.3807318: gra: 1249 pixels above threshold within cell, 33 granules detected (cell 1dd56d8b)
-1796045992.385151: dnd: MAD spot threshold=6.709, raw spots detected=13
-1796045992.3859909: dnd: 173 pixels above threshold within cell, 12 granules detected (cell 1dd56d8b)
-1796045992.399352: Processing sample: 531b09de__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-2
-1796045992.399359: Assigned condition: TMD
-1796045992.3994749: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-2.tif
-1796045992.400994: Projected image shape: (2, 256, 256)
-1796045992.401707: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/531b09de__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-2/masks
-1796045992.407161: Cell mean NLS intensity (normalization factor): 7778.3030
-1796045992.409885: gra: MAD spot threshold=14.897, raw spots detected=47
-1796045992.4109519: gra: 3034 pixels above threshold within cell, 47 granules detected (cell 531b09de)
-1796045992.414281: dnd: MAD spot threshold=0.000, raw spots detected=0
-1796045992.414793: dnd: 0 pixels above threshold within cell, 0 granules detected (cell 531b09de)
-1796045992.426796: Processing sample: b2668dd8__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-13_merged
-1796045992.4268029: Assigned condition: CTRL
-1796045992.426898: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-13_merged.tif
-1796045992.4296389: Projected image shape: (3, 300, 300)
-1796045992.430482: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/b2668dd8__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-13_merged/masks
-1796045992.437549: Cell mean NLS intensity (normalization factor): 288.4709
-1796045992.440798: gra: MAD spot threshold=10.754, raw spots detected=71
-1796045992.4418619: gra: 1327 pixels above threshold within cell, 35 granules detected (cell b2668dd8)
-1796045992.446305: dnd: MAD spot threshold=8.236, raw spots detected=45
-1796045992.447402: dnd: 721 pixels above threshold within cell, 31 granules detected (cell b2668dd8)
-1796045992.462847: Processing sample: 2b20e1be__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-1_merged
-1796045992.462854: Assigned condition: KD
-1796045992.46295: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-1_merged.tif
-1796045992.465704: Projected image shape: (3, 300, 300)
-1796045992.4665291: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/2b20e1be__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-1_merged/masks
-1796045992.4737651: Cell mean NLS intensity (normalization factor): 1599.0115
-1796045992.47725: gra: MAD spot threshold=6.716, raw spots detected=43
-1796045992.478395: gra: 1758 pixels above threshold within cell, 41 granules detected (cell 2b20e1be)
-1796045992.4831731: dnd: MAD spot threshold=8.145, raw spots detected=66
-1796045992.484432: dnd: 2382 pixels above threshold within cell, 54 granules detected (cell 2b20e1be)
-1796045992.5004969: Processing sample: 86b1b2ba__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-9_merged
-1796045992.500504: Assigned condition: TMD
-1796045992.500606: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-9_merged.tif
-1796045992.503365: Projected image shape: (3, 300, 300)
-1796045992.504174: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/86b1b2ba__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-9_merged/masks
-1796045992.511143: Cell mean NLS intensity (normalization factor): 538.8865
-1796045992.514741: gra: MAD spot threshold=8.856, raw spots detected=61
-1796045992.516075: gra: 1988 pixels above threshold within cell, 61 granules detected (cell 86b1b2ba)
-1796045992.521276: dnd: MAD spot threshold=7.965, raw spots detected=76
-1796045992.522709: dnd: 2414 pixels above threshold within cell, 76 granules detected (cell 86b1b2ba)
-1796045992.539029: Processing sample: b7217c8c__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-3
-1796045992.5390358: Assigned condition: TMD
-1796045992.539138: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-3.tif
-1796045992.54066: Projected image shape: (2, 256, 256)
-1796045992.541408: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/b7217c8c__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-3/masks
-1796045992.5470679: Cell mean NLS intensity (normalization factor): 784.3508
-1796045992.5497448: gra: MAD spot threshold=9.102, raw spots detected=23
-1796045992.5517728: gra: 1664 pixels above threshold within cell, 23 granules detected (cell b7217c8c)
-1796045992.554686: dnd: MAD spot threshold=0.000, raw spots detected=0
-1796045992.555201: dnd: 0 pixels above threshold within cell, 0 granules detected (cell b7217c8c)
-1796045992.5671208: Processing sample: 687c20f3__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-5_merged
-1796045992.5671282: Assigned condition: CTRL
-1796045992.567229: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-5_merged.tif
-1796045992.570004: Projected image shape: (3, 300, 300)
-1796045992.570844: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/687c20f3__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-5_merged/masks
-1796045992.577971: Cell mean NLS intensity (normalization factor): 338.9858
-1796045992.581491: gra: MAD spot threshold=8.551, raw spots detected=47
-1796045992.582599: gra: 2186 pixels above threshold within cell, 36 granules detected (cell 687c20f3)
-1796045992.587599: dnd: MAD spot threshold=7.754, raw spots detected=38
-1796045992.588692: dnd: 1307 pixels above threshold within cell, 37 granules detected (cell 687c20f3)
-1796045992.604427: Processing sample: 9156340d__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-6
-1796045992.604435: Assigned condition: TMD
-1796045992.604535: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-6.tif
-1796045992.6066382: Projected image shape: (3, 256, 256)
-1796045992.607332: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/9156340d__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-6/masks
-1796045992.6128268: Cell mean NLS intensity (normalization factor): 6091.1042
-1796045992.615432: gra: MAD spot threshold=15.646, raw spots detected=68
-1796045992.616596: gra: 2286 pixels above threshold within cell, 63 granules detected (cell 9156340d)
-1796045992.6208231: dnd: MAD spot threshold=13.261, raw spots detected=59
-1796045992.622002: dnd: 3460 pixels above threshold within cell, 58 granules detected (cell 9156340d)
-1796045992.636118: Processing sample: 92dcdef1__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-4
-1796045992.636126: Assigned condition: TMD
-1796045992.636245: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-4.tif
-1796045992.638367: Projected image shape: (3, 256, 256)
-1796045992.639136: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/92dcdef1__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-4/masks
-1796045992.6446311: Cell mean NLS intensity (normalization factor): 6869.3436
-1796045992.6471412: gra: MAD spot threshold=22.195, raw spots detected=63
-1796045992.648457: gra: 3076 pixels above threshold within cell, 58 granules detected (cell 92dcdef1)
-1796045992.653204: dnd: MAD spot threshold=19.849, raw spots detected=80
-1796045992.654751: dnd: 4115 pixels above threshold within cell, 71 granules detected (cell 92dcdef1)
-1796045992.670515: Processing sample: 8a380588__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-8_merged
-1796045992.67053: Assigned condition: TMD
-1796045992.6706839: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-8_merged.tif
-1796045992.673578: Projected image shape: (3, 300, 300)
-1796045992.6746: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/8a380588__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-8_merged/masks
-1796045992.6821702: Cell mean NLS intensity (normalization factor): 474.6848
-1796045992.6856: gra: MAD spot threshold=6.793, raw spots detected=27
-1796045992.686678: gra: 638 pixels above threshold within cell, 26 granules detected (cell 8a380588)
-1796045992.6914408: dnd: MAD spot threshold=7.707, raw spots detected=47
-1796045992.6926541: dnd: 1066 pixels above threshold within cell, 47 granules detected (cell 8a380588)
-1796045992.708968: Processing sample: 6e822573__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-1
-1796045992.708976: Assigned condition: TMD
-1796045992.7090719: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-1.tif
-1796045992.71121: Projected image shape: (3, 256, 256)
-1796045992.7120142: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/6e822573__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-1/masks
-1796045992.7177138: Cell mean NLS intensity (normalization factor): 886.3182
-1796045992.720433: gra: MAD spot threshold=8.451, raw spots detected=37
-1796045992.721449: gra: 1464 pixels above threshold within cell, 37 granules detected (cell 6e822573)
-1796045992.725219: dnd: MAD spot threshold=9.321, raw spots detected=46
-1796045992.726269: dnd: 1730 pixels above threshold within cell, 46 granules detected (cell 6e822573)
-1796045992.739724: Processing sample: 343be66c__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-15
-1796045992.7397308: Assigned condition: TMD
-1796045992.7398221: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-15.tif
-1796045992.741993: Projected image shape: (3, 256, 256)
-1796045992.742709: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/343be66c__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-15/masks
-1796045992.748251: Cell mean NLS intensity (normalization factor): 1964.5852
-1796045992.751016: gra: MAD spot threshold=9.713, raw spots detected=58
-1796045992.752193: gra: 1163 pixels above threshold within cell, 50 granules detected (cell 343be66c)
-1796045992.7561889: dnd: MAD spot threshold=9.694, raw spots detected=62
-1796045992.757409: dnd: 3191 pixels above threshold within cell, 59 granules detected (cell 343be66c)
-1796045992.771054: Processing sample: 924f24e2__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-12_merged
-1796045992.771061: Assigned condition: KD
-1796045992.771156: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-12_merged.tif
-1796045992.774146: Projected image shape: (3, 300, 300)
-1796045992.7750232: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/924f24e2__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-12_merged/masks
-1796045992.782145: Cell mean NLS intensity (normalization factor): 259.7007
-1796045992.785773: gra: MAD spot threshold=9.254, raw spots detected=22
-1796045992.7866828: gra: 442 pixels above threshold within cell, 11 granules detected (cell 924f24e2)
-1796045992.7913442: dnd: MAD spot threshold=7.851, raw spots detected=22
-1796045992.792227: dnd: 428 pixels above threshold within cell, 13 granules detected (cell 924f24e2)
-1796045992.807658: Processing sample: 28274f7f__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-4_merged
-1796045992.807667: Assigned condition: TMD
-1796045992.807761: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-4_merged.tif
-1796045992.810643: Projected image shape: (3, 300, 300)
-1796045992.811679: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/28274f7f__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-4_merged/masks
-1796045992.818919: Cell mean NLS intensity (normalization factor): 394.4400
-1796045992.822381: gra: MAD spot threshold=7.961, raw spots detected=18
-1796045992.823361: gra: 804 pixels above threshold within cell, 17 granules detected (cell 28274f7f)
-1796045992.828028: dnd: MAD spot threshold=7.965, raw spots detected=27
-1796045992.829043: dnd: 824 pixels above threshold within cell, 27 granules detected (cell 28274f7f)
-1796045992.844566: Processing sample: 18c8c363__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-3_merged
-1796045992.844574: Assigned condition: CTRL
-1796045992.844665: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-3_merged.tif
-1796045992.8474329: Projected image shape: (3, 300, 300)
-1796045992.848381: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/18c8c363__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-3_merged/masks
-1796045992.8554938: Cell mean NLS intensity (normalization factor): 1242.9745
-1796045992.858887: gra: MAD spot threshold=6.266, raw spots detected=50
-1796045992.8602161: gra: 1954 pixels above threshold within cell, 45 granules detected (cell 18c8c363)
-1796045992.8648698: dnd: MAD spot threshold=9.492, raw spots detected=98
-1796045992.866519: dnd: 5652 pixels above threshold within cell, 92 granules detected (cell 18c8c363)
-1796045992.883451: Processing sample: bb026a4a__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-6_merged
-1796045992.8834581: Assigned condition: TMD
-1796045992.883553: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-6_merged.tif
-1796045992.886306: Projected image shape: (3, 300, 300)
-1796045992.8873081: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/bb026a4a__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-6_merged/masks
-1796045992.894687: Cell mean NLS intensity (normalization factor): 334.4978
-1796045992.8980842: gra: MAD spot threshold=7.419, raw spots detected=27
-1796045992.8990679: gra: 558 pixels above threshold within cell, 24 granules detected (cell bb026a4a)
-1796045992.903618: dnd: MAD spot threshold=7.222, raw spots detected=22
-1796045992.9045298: dnd: 460 pixels above threshold within cell, 22 granules detected (cell bb026a4a)
-1796045992.920105: Processing sample: f9fb3cc5__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-13_merged
-1796045992.9201121: Assigned condition: TMD
-1796045992.9202108: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-13_merged.tif
-1796045992.9229922: Projected image shape: (3, 300, 300)
-1796045992.923894: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/f9fb3cc5__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-13_merged/masks
-1796045992.931005: Cell mean NLS intensity (normalization factor): 271.0926
-1796045992.934597: gra: MAD spot threshold=11.876, raw spots detected=0
-1796045992.935246: gra: 0 pixels above threshold within cell, 0 granules detected (cell f9fb3cc5)
-1796045992.9389389: dnd: MAD spot threshold=7.453, raw spots detected=24
-1796045992.939877: dnd: 615 pixels above threshold within cell, 23 granules detected (cell f9fb3cc5)
-1796045992.953425: Processing sample: 22af3639__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-4
-1796045992.953432: Assigned condition: CTRL
-1796045992.953534: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-4.tif
-1796045992.955616: Projected image shape: (3, 256, 256)
-1796045992.95632: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/22af3639__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-4/masks
-1796045992.961789: Cell mean NLS intensity (normalization factor): 975.3850
-1796045992.964463: gra: MAD spot threshold=14.982, raw spots detected=33
-1796045992.965463: gra: 1620 pixels above threshold within cell, 31 granules detected (cell 22af3639)
-1796045992.969226: dnd: MAD spot threshold=12.314, raw spots detected=52
-1796045992.9702542: dnd: 2210 pixels above threshold within cell, 49 granules detected (cell 22af3639)
-1796045992.9834628: Processing sample: 0d577821__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-5
-1796045992.9834712: Assigned condition: KD
-1796045992.983562: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-5.tif
-1796045992.985666: Projected image shape: (3, 256, 256)
-1796045992.9863591: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/0d577821__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-5/masks
-1796045992.9919739: Cell mean NLS intensity (normalization factor): 1362.8702
-1796045992.9944289: gra: MAD spot threshold=16.921, raw spots detected=29
-1796045992.995271: gra: 1697 pixels above threshold within cell, 20 granules detected (cell 0d577821)
-1796045992.998882: dnd: MAD spot threshold=14.506, raw spots detected=49
-1796045992.999867: dnd: 1908 pixels above threshold within cell, 43 granules detected (cell 0d577821)
-1796045993.013463: Processing sample: 720bbc52__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-9_merged
-1796045993.01347: Assigned condition: CTRL
-1796045993.01357: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-9_merged.tif
-1796045993.016344: Projected image shape: (3, 300, 300)
-1796045993.017202: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/720bbc52__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-9_merged/masks
-1796045993.0243971: Cell mean NLS intensity (normalization factor): 257.3151
-1796045993.0279071: gra: MAD spot threshold=7.487, raw spots detected=30
-1796045993.028946: gra: 2029 pixels above threshold within cell, 27 granules detected (cell 720bbc52)
-1796045993.033356: dnd: MAD spot threshold=7.188, raw spots detected=33
-1796045993.034373: dnd: 1267 pixels above threshold within cell, 32 granules detected (cell 720bbc52)
-1796045993.049856: Processing sample: 353da5c0__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-14
-1796045993.0498629: Assigned condition: TMD
-1796045993.04996: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-14.tif
-1796045993.052072: Projected image shape: (3, 256, 256)
-1796045993.0527868: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/353da5c0__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-14/masks
-1796045993.058454: Cell mean NLS intensity (normalization factor): 2008.0485
-1796045993.061049: gra: MAD spot threshold=8.413, raw spots detected=63
-1796045993.062326: gra: 1731 pixels above threshold within cell, 63 granules detected (cell 353da5c0)
-1796045993.0666418: dnd: MAD spot threshold=9.765, raw spots detected=57
-1796045993.0678132: dnd: 4030 pixels above threshold within cell, 56 granules detected (cell 353da5c0)
-1796045993.081291: Processing sample: a2d0e9c6__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-2
-1796045993.0812979: Assigned condition: TMD
-1796045993.081392: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-2.tif
-1796045993.0835001: Projected image shape: (3, 256, 256)
-1796045993.084233: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/a2d0e9c6__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-2/masks
-1796045993.089639: Cell mean NLS intensity (normalization factor): 813.2929
-1796045993.0923579: gra: MAD spot threshold=10.705, raw spots detected=69
-1796045993.093566: gra: 1659 pixels above threshold within cell, 69 granules detected (cell a2d0e9c6)
-1796045993.0978692: dnd: MAD spot threshold=9.692, raw spots detected=87
-1796045993.099298: dnd: 2026 pixels above threshold within cell, 85 granules detected (cell a2d0e9c6)
-1796045995.669047: Saved contact sheet to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/contact_sheet_MAD.png
-1796045995.712069: Samples per condition: {'TMD': 33, 'CTRL': 25, 'KD': 24}
-1796045995.712071: Total pixel measurements collected: 263512
-1796045995.712091: Saving pixel measurements to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/pixel_measurements.csv
-1796045996.141015: Total granule measurements collected: 6170
-1796045996.1410298: Saving granule measurements to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/granule_measurements.csv
-1796045996.166902: Saved per-cell measurements to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/cell_measurements.csv
-1796045996.240284: Saved GRA pixel-distance KDE to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/gra_distance_kde.png
-1796045996.3143702: Saved GRA granule-distance KDE to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/gra_granule_distance_kde.png
-1796045996.394753: Saved GRA edge-granule percentage plot to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/gra_edge_granule_percentage.png
-1796045996.980591: Saved per-cell measurement plot to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/cell_measurements.png
-1796045997.052005: Saved 42 pairwise condition comparisons (18 with p < 0.05, uncorrected) to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/condition_statistics.csv
-1796045997.052007: Finished processing 82 samples in 7.4s
+1796053200.430738: Root directory: /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a
+1796053200.4307451: Output directory: /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output
+1796053200.4314082: Found 82 samples to process.
+1796053200.431413: Granule mask method: MAD
+1796053200.4314141: Using precomputed masks for all samples.
+1796053201.106261: Processing sample: 6887d760__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-9_merged
+1796053201.106355: Assigned condition: KD
+1796053201.106569: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-9_merged.tif
+1796053201.10992: Projected image shape: (3, 300, 300)
+1796053201.1110349: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/6887d760__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-9_merged/masks
+1796053201.1190872: Cell mean NLS intensity (normalization factor): 330.3388
+1796053201.123552: gra: MAD spot threshold=7.244, raw spots detected=34
+1796053201.1249988: gra: 3605 pixels above threshold within cell, 33 granules detected (cell 6887d760)
+1796053201.130218: dnd: MAD spot threshold=6.411, raw spots detected=45
+1796053201.131563: dnd: 884 pixels above threshold within cell, 43 granules detected (cell 6887d760)
+1796053201.154909: Processing sample: f8cf5db5__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-1
+1796053201.154917: Assigned condition: TMD
+1796053201.1550028: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-1.tif
+1796053201.156877: Projected image shape: (2, 256, 256)
+1796053201.157742: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/f8cf5db5__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-1/masks
+1796053201.163747: Cell mean NLS intensity (normalization factor): 3737.4840
+1796053201.1664069: gra: MAD spot threshold=15.712, raw spots detected=99
+1796053201.167747: gra: 2388 pixels above threshold within cell, 57 granules detected (cell f8cf5db5)
+1796053201.1713011: dnd: MAD spot threshold=0.000, raw spots detected=0
+1796053201.172829: dnd: 0 pixels above threshold within cell, 0 granules detected (cell f8cf5db5)
+1796053201.185709: Processing sample: f9512889__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-4
+1796053201.185716: Assigned condition: CTRL
+1796053201.185792: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-4.tif
+1796053201.1874251: Projected image shape: (2, 256, 256)
+1796053201.188247: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/f9512889__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-4/masks
+1796053201.1943529: Cell mean NLS intensity (normalization factor): 1476.2191
+1796053201.197147: gra: MAD spot threshold=11.645, raw spots detected=40
+1796053201.1982138: gra: 3347 pixels above threshold within cell, 36 granules detected (cell f9512889)
+1796053201.2014358: dnd: MAD spot threshold=0.000, raw spots detected=0
+1796053201.2020102: dnd: 0 pixels above threshold within cell, 0 granules detected (cell f9512889)
+1796053201.2158442: Processing sample: c7de26ba__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-12_merged
+1796053201.215851: Assigned condition: TMD
+1796053201.216461: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-12_merged.tif
+1796053201.219518: Projected image shape: (3, 300, 300)
+1796053201.2204301: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/c7de26ba__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-12_merged/masks
+1796053201.228006: Cell mean NLS intensity (normalization factor): 932.3785
+1796053201.231661: gra: MAD spot threshold=6.078, raw spots detected=62
+1796053201.2330382: gra: 1639 pixels above threshold within cell, 53 granules detected (cell c7de26ba)
+1796053201.23824: dnd: MAD spot threshold=6.493, raw spots detected=92
+1796053201.239855: dnd: 2511 pixels above threshold within cell, 89 granules detected (cell c7de26ba)
+1796053201.257204: Processing sample: b577bdad__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-7
+1796053201.257211: Assigned condition: TMD
+1796053201.257302: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-7.tif
+1796053201.259618: Projected image shape: (3, 256, 256)
+1796053201.260519: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/b577bdad__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-7/masks
+1796053201.2663229: Cell mean NLS intensity (normalization factor): 3168.6834
+1796053201.269144: gra: MAD spot threshold=9.138, raw spots detected=63
+1796053201.270317: gra: 2568 pixels above threshold within cell, 58 granules detected (cell b577bdad)
+1796053201.2745678: dnd: MAD spot threshold=12.150, raw spots detected=74
+1796053201.275821: dnd: 3702 pixels above threshold within cell, 63 granules detected (cell b577bdad)
+1796053201.2897139: Processing sample: a309fda9__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-11_merged
+1796053201.289721: Assigned condition: CTRL
+1796053201.289809: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-11_merged.tif
+1796053201.2928152: Projected image shape: (3, 300, 300)
+1796053201.293771: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/a309fda9__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-11_merged/masks
+1796053201.3014662: Cell mean NLS intensity (normalization factor): 319.3446
+1796053201.304969: gra: MAD spot threshold=6.813, raw spots detected=50
+1796053201.30631: gra: 3401 pixels above threshold within cell, 48 granules detected (cell a309fda9)
+1796053201.311409: dnd: MAD spot threshold=6.182, raw spots detected=70
+1796053201.312992: dnd: 3061 pixels above threshold within cell, 68 granules detected (cell a309fda9)
+1796053201.330474: Processing sample: c1b64987__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-8
+1796053201.3304808: Assigned condition: TMD
+1796053201.330573: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-8.tif
+1796053201.332883: Projected image shape: (3, 256, 256)
+1796053201.333673: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/c1b64987__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-8/masks
+1796053201.339776: Cell mean NLS intensity (normalization factor): 1606.3923
+1796053201.342407: gra: MAD spot threshold=12.759, raw spots detected=83
+1796053201.343851: gra: 4888 pixels above threshold within cell, 83 granules detected (cell c1b64987)
+1796053201.348395: dnd: MAD spot threshold=11.048, raw spots detected=84
+1796053201.349937: dnd: 5127 pixels above threshold within cell, 83 granules detected (cell c1b64987)
+1796053201.364539: Processing sample: e893d0aa__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-14_merged
+1796053201.364545: Assigned condition: CTRL
+1796053201.3646321: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-14_merged.tif
+1796053201.3676429: Projected image shape: (3, 300, 300)
+1796053201.368455: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/e893d0aa__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-14_merged/masks
+1796053201.375991: Cell mean NLS intensity (normalization factor): 274.5917
+1796053201.379665: gra: MAD spot threshold=6.724, raw spots detected=72
+1796053201.3810072: gra: 2996 pixels above threshold within cell, 57 granules detected (cell e893d0aa)
+1796053201.386079: dnd: MAD spot threshold=5.080, raw spots detected=48
+1796053201.387336: dnd: 1528 pixels above threshold within cell, 48 granules detected (cell e893d0aa)
+1796053201.401729: Processing sample: de95cda7__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-3
+1796053201.401738: Assigned condition: TMD
+1796053201.401824: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-3.tif
+1796053201.4041011: Projected image shape: (3, 256, 256)
+1796053201.404823: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/de95cda7__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-3/masks
+1796053201.410354: Cell mean NLS intensity (normalization factor): 1356.2944
+1796053201.4130838: gra: MAD spot threshold=7.995, raw spots detected=33
+1796053201.41404: gra: 1991 pixels above threshold within cell, 32 granules detected (cell de95cda7)
+1796053201.417822: dnd: MAD spot threshold=7.195, raw spots detected=50
+1796053201.418883: dnd: 2576 pixels above threshold within cell, 50 granules detected (cell de95cda7)
+1796053201.432467: Processing sample: 43f56c82__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-10
+1796053201.4324741: Assigned condition: TMD
+1796053201.432559: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-10.tif
+1796053201.434809: Projected image shape: (3, 256, 256)
+1796053201.435425: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/43f56c82__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-10/masks
+1796053201.440983: Cell mean NLS intensity (normalization factor): 1432.3892
+1796053201.443529: gra: MAD spot threshold=6.833, raw spots detected=52
+1796053201.444531: gra: 1413 pixels above threshold within cell, 42 granules detected (cell 43f56c82)
+1796053201.448373: dnd: MAD spot threshold=6.023, raw spots detected=52
+1796053201.449583: dnd: 2462 pixels above threshold within cell, 45 granules detected (cell 43f56c82)
+1796053201.4631839: Processing sample: 4860970e__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-7_merged
+1796053201.46319: Assigned condition: KD
+1796053201.463277: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-7_merged.tif
+1796053201.4662201: Projected image shape: (3, 300, 300)
+1796053201.467071: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/4860970e__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-7_merged/masks
+1796053201.474686: Cell mean NLS intensity (normalization factor): 1080.4898
+1796053201.477952: gra: MAD spot threshold=7.368, raw spots detected=33
+1796053201.479039: gra: 2688 pixels above threshold within cell, 32 granules detected (cell 4860970e)
+1796053201.4835682: dnd: MAD spot threshold=7.254, raw spots detected=90
+1796053201.485125: dnd: 4533 pixels above threshold within cell, 88 granules detected (cell 4860970e)
+1796053201.501888: Processing sample: 09e02a4c__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-15_merged
+1796053201.501896: Assigned condition: TMD
+1796053201.5019798: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-15_merged.tif
+1796053201.50493: Projected image shape: (3, 300, 300)
+1796053201.505831: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/09e02a4c__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-15_merged/masks
+1796053201.5130801: Cell mean NLS intensity (normalization factor): 347.7035
+1796053201.51641: gra: MAD spot threshold=6.457, raw spots detected=51
+1796053201.517612: gra: 2347 pixels above threshold within cell, 48 granules detected (cell 09e02a4c)
+1796053201.522673: dnd: MAD spot threshold=5.397, raw spots detected=48
+1796053201.5238452: dnd: 1825 pixels above threshold within cell, 45 granules detected (cell 09e02a4c)
+1796053201.539922: Processing sample: e31c05ae__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-15_merged
+1796053201.5399292: Assigned condition: CTRL
+1796053201.540021: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-15_merged.tif
+1796053201.542984: Projected image shape: (3, 300, 300)
+1796053201.543961: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/e31c05ae__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-15_merged/masks
+1796053201.551394: Cell mean NLS intensity (normalization factor): 720.9574
+1796053201.554883: gra: MAD spot threshold=7.766, raw spots detected=69
+1796053201.556405: gra: 4310 pixels above threshold within cell, 63 granules detected (cell e31c05ae)
+1796053201.561771: dnd: MAD spot threshold=7.695, raw spots detected=99
+1796053201.5634282: dnd: 5095 pixels above threshold within cell, 93 granules detected (cell e31c05ae)
+1796053201.581301: Processing sample: 6001946c__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-11
+1796053201.5813088: Assigned condition: TMD
+1796053201.5814111: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-11.tif
+1796053201.583835: Projected image shape: (3, 256, 256)
+1796053201.5846221: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/6001946c__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-11/masks
+1796053201.590572: Cell mean NLS intensity (normalization factor): 1301.7939
+1796053201.593481: gra: MAD spot threshold=7.120, raw spots detected=72
+1796053201.594871: gra: 3038 pixels above threshold within cell, 65 granules detected (cell 6001946c)
+1796053201.5993652: dnd: MAD spot threshold=6.776, raw spots detected=77
+1796053201.600876: dnd: 3784 pixels above threshold within cell, 76 granules detected (cell 6001946c)
+1796053201.615687: Processing sample: 738f2226__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-12_merged
+1796053201.615694: Assigned condition: CTRL
+1796053201.615793: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-12_merged.tif
+1796053201.6188512: Projected image shape: (3, 300, 300)
+1796053201.6198668: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/738f2226__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-12_merged/masks
+1796053201.62769: Cell mean NLS intensity (normalization factor): 274.0298
+1796053201.631266: gra: MAD spot threshold=7.011, raw spots detected=55
+1796053201.632595: gra: 3759 pixels above threshold within cell, 51 granules detected (cell 738f2226)
+1796053201.6378949: dnd: MAD spot threshold=6.024, raw spots detected=65
+1796053201.6392791: dnd: 2463 pixels above threshold within cell, 64 granules detected (cell 738f2226)
+1796053201.656448: Processing sample: 919d64c6__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-4
+1796053201.656456: Assigned condition: KD
+1796053201.6565492: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-4.tif
+1796053201.6593978: Projected image shape: (3, 256, 256)
+1796053201.660269: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/919d64c6__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-4/masks
+1796053201.666215: Cell mean NLS intensity (normalization factor): 559.2005
+1796053201.668939: gra: MAD spot threshold=6.964, raw spots detected=50
+1796053201.670049: gra: 2561 pixels above threshold within cell, 43 granules detected (cell 919d64c6)
+1796053201.6741261: dnd: MAD spot threshold=6.442, raw spots detected=66
+1796053201.6752992: dnd: 2720 pixels above threshold within cell, 61 granules detected (cell 919d64c6)
+1796053201.6895208: Processing sample: bc380684__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-9
+1796053201.689528: Assigned condition: TMD
+1796053201.689623: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-9.tif
+1796053201.6919072: Projected image shape: (3, 256, 256)
+1796053201.692697: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/bc380684__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-9/masks
+1796053201.698428: Cell mean NLS intensity (normalization factor): 2273.4485
+1796053201.701088: gra: MAD spot threshold=14.111, raw spots detected=62
+1796053201.7023392: gra: 2581 pixels above threshold within cell, 47 granules detected (cell bc380684)
+1796053201.706235: dnd: MAD spot threshold=13.013, raw spots detected=98
+1796053201.7075598: dnd: 3415 pixels above threshold within cell, 73 granules detected (cell bc380684)
+1796053201.721622: Processing sample: 91ce8577__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-3
+1796053201.721629: Assigned condition: KD
+1796053201.721733: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-3.tif
+1796053201.7240372: Projected image shape: (3, 256, 256)
+1796053201.724881: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/91ce8577__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-3/masks
+1796053201.730776: Cell mean NLS intensity (normalization factor): 2536.4935
+1796053201.733519: gra: MAD spot threshold=11.176, raw spots detected=54
+1796053201.7346911: gra: 2989 pixels above threshold within cell, 54 granules detected (cell 91ce8577)
+1796053201.738821: dnd: MAD spot threshold=10.693, raw spots detected=71
+1796053201.740232: dnd: 3941 pixels above threshold within cell, 71 granules detected (cell 91ce8577)
+1796053201.754267: Processing sample: 412cd431__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-8_merged
+1796053201.7542741: Assigned condition: KD
+1796053201.754364: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-8_merged.tif
+1796053201.7574441: Projected image shape: (3, 300, 300)
+1796053201.7582898: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/412cd431__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-8_merged/masks
+1796053201.765882: Cell mean NLS intensity (normalization factor): 717.4622
+1796053201.769334: gra: MAD spot threshold=6.886, raw spots detected=13
+1796053201.770806: gra: 448 pixels above threshold within cell, 12 granules detected (cell 412cd431)
+1796053201.775188: dnd: MAD spot threshold=6.714, raw spots detected=50
+1796053201.776416: dnd: 2218 pixels above threshold within cell, 48 granules detected (cell 412cd431)
+1796053201.793785: Processing sample: f50055ef__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-1
+1796053201.793793: Assigned condition: CTRL
+1796053201.7939131: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-1.tif
+1796053201.795558: Projected image shape: (2, 256, 256)
+1796053201.7963562: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/f50055ef__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-1/masks
+1796053201.8020449: Cell mean NLS intensity (normalization factor): 7555.9916
+1796053201.804688: gra: MAD spot threshold=14.819, raw spots detected=81
+1796053201.805778: gra: 3057 pixels above threshold within cell, 46 granules detected (cell f50055ef)
+1796053201.809112: dnd: MAD spot threshold=0.000, raw spots detected=0
+1796053201.8096352: dnd: 0 pixels above threshold within cell, 0 granules detected (cell f50055ef)
+1796053201.821717: Processing sample: f7d023ac__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-2_merged
+1796053201.821724: Assigned condition: KD
+1796053201.821803: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-2_merged.tif
+1796053201.824544: Projected image shape: (3, 300, 300)
+1796053201.825523: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/f7d023ac__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-2_merged/masks
+1796053201.833278: Cell mean NLS intensity (normalization factor): 295.8995
+1796053201.8367941: gra: MAD spot threshold=7.819, raw spots detected=44
+1796053201.838051: gra: 4456 pixels above threshold within cell, 44 granules detected (cell f7d023ac)
+1796053201.843168: dnd: MAD spot threshold=5.913, raw spots detected=59
+1796053201.844629: dnd: 2661 pixels above threshold within cell, 59 granules detected (cell f7d023ac)
+1796053201.860982: Processing sample: 2de9a79d__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-4_merged
+1796053201.8609889: Assigned condition: KD
+1796053201.861094: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-4_merged.tif
+1796053201.864077: Projected image shape: (3, 300, 300)
+1796053201.864985: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/2de9a79d__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-4_merged/masks
+1796053201.872331: Cell mean NLS intensity (normalization factor): 344.7833
+1796053201.875819: gra: MAD spot threshold=5.465, raw spots detected=57
+1796053201.877056: gra: 2125 pixels above threshold within cell, 50 granules detected (cell 2de9a79d)
+1796053201.8822982: dnd: MAD spot threshold=4.679, raw spots detected=36
+1796053201.883492: dnd: 1137 pixels above threshold within cell, 34 granules detected (cell 2de9a79d)
+1796053201.900038: Processing sample: a547158e__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_Tdrd7a-KD-2
+1796053201.900046: Assigned condition: KD
+1796053201.900159: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_Tdrd7a-KD-2.tif
+1796053201.901849: Projected image shape: (2, 256, 256)
+1796053201.90265: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/a547158e__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_Tdrd7a-KD-2/masks
+1796053201.9085069: Cell mean NLS intensity (normalization factor): 909.4630
+1796053201.911205: gra: MAD spot threshold=6.751, raw spots detected=56
+1796053201.912365: gra: 2452 pixels above threshold within cell, 54 granules detected (cell a547158e)
+1796053201.915841: dnd: MAD spot threshold=0.000, raw spots detected=0
+1796053201.916359: dnd: 0 pixels above threshold within cell, 0 granules detected (cell a547158e)
+1796053201.928544: Processing sample: 14c6105c__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-3_merged
+1796053201.928551: Assigned condition: KD
+1796053201.928638: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-3_merged.tif
+1796053201.931641: Projected image shape: (3, 300, 300)
+1796053201.932605: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/14c6105c__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-3_merged/masks
+1796053201.9401631: Cell mean NLS intensity (normalization factor): 293.9836
+1796053201.943567: gra: MAD spot threshold=9.058, raw spots detected=88
+1796053201.945052: gra: 3669 pixels above threshold within cell, 55 granules detected (cell 14c6105c)
+1796053201.950142: dnd: MAD spot threshold=7.056, raw spots detected=79
+1796053201.951335: dnd: 1934 pixels above threshold within cell, 46 granules detected (cell 14c6105c)
+1796053201.968128: Processing sample: bce9b93d__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-13
+1796053201.9681349: Assigned condition: TMD
+1796053201.968231: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-13.tif
+1796053201.970516: Projected image shape: (3, 256, 256)
+1796053201.971284: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/bce9b93d__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-13/masks
+1796053201.977097: Cell mean NLS intensity (normalization factor): 1245.6061
+1796053201.9796941: gra: MAD spot threshold=8.721, raw spots detected=90
+1796053201.981123: gra: 2903 pixels above threshold within cell, 88 granules detected (cell bce9b93d)
+1796053201.985798: dnd: MAD spot threshold=7.149, raw spots detected=88
+1796053201.9873312: dnd: 3899 pixels above threshold within cell, 86 granules detected (cell bce9b93d)
+1796053202.002487: Processing sample: fd8e552b__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-5
+1796053202.0024939: Assigned condition: TMD
+1796053202.002593: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-5.tif
+1796053202.004931: Projected image shape: (3, 256, 256)
+1796053202.0057511: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/fd8e552b__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-5/masks
+1796053202.0115001: Cell mean NLS intensity (normalization factor): 5814.5487
+1796053202.014004: gra: MAD spot threshold=18.182, raw spots detected=127
+1796053202.0152571: gra: 3194 pixels above threshold within cell, 69 granules detected (cell fd8e552b)
+1796053202.019524: dnd: MAD spot threshold=24.284, raw spots detected=123
+1796053202.020802: dnd: 4615 pixels above threshold within cell, 69 granules detected (cell fd8e552b)
+1796053202.0352068: Processing sample: 4931b86a__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-1_merged
+1796053202.0352142: Assigned condition: CTRL
+1796053202.0353029: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-1_merged.tif
+1796053202.038252: Projected image shape: (3, 300, 300)
+1796053202.0391538: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/4931b86a__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-1_merged/masks
+1796053202.0463428: Cell mean NLS intensity (normalization factor): 323.9209
+1796053202.049709: gra: MAD spot threshold=9.291, raw spots detected=41
+1796053202.050881: gra: 4336 pixels above threshold within cell, 37 granules detected (cell 4931b86a)
+1796053202.055658: dnd: MAD spot threshold=6.543, raw spots detected=59
+1796053202.056946: dnd: 2732 pixels above threshold within cell, 56 granules detected (cell 4931b86a)
+1796053202.0731132: Processing sample: 316e3044__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-14_merged
+1796053202.07312: Assigned condition: TMD
+1796053202.073215: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-14_merged.tif
+1796053202.076164: Projected image shape: (3, 300, 300)
+1796053202.0770738: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/316e3044__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-14_merged/masks
+1796053202.08432: Cell mean NLS intensity (normalization factor): 319.7578
+1796053202.087801: gra: MAD spot threshold=7.262, raw spots detected=65
+1796053202.08919: gra: 2238 pixels above threshold within cell, 54 granules detected (cell 316e3044)
+1796053202.0939038: dnd: MAD spot threshold=5.673, raw spots detected=56
+1796053202.095148: dnd: 2170 pixels above threshold within cell, 54 granules detected (cell 316e3044)
+1796053202.111984: Processing sample: 0c18c605__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-6
+1796053202.111991: Assigned condition: CTRL
+1796053202.1120992: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-6.tif
+1796053202.11447: Projected image shape: (3, 256, 256)
+1796053202.115223: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/0c18c605__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-6/masks
+1796053202.121085: Cell mean NLS intensity (normalization factor): 1893.7847
+1796053202.123756: gra: MAD spot threshold=16.933, raw spots detected=78
+1796053202.124985: gra: 3314 pixels above threshold within cell, 65 granules detected (cell 0c18c605)
+1796053202.129194: dnd: MAD spot threshold=11.766, raw spots detected=84
+1796053202.1306071: dnd: 4169 pixels above threshold within cell, 76 granules detected (cell 0c18c605)
+1796053202.1446831: Processing sample: 561226e3__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-3
+1796053202.14469: Assigned condition: CTRL
+1796053202.144779: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-3.tif
+1796053202.1464179: Projected image shape: (2, 256, 256)
+1796053202.14722: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/561226e3__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-3/masks
+1796053202.1528409: Cell mean NLS intensity (normalization factor): 3278.9732
+1796053202.1554291: gra: MAD spot threshold=7.044, raw spots detected=87
+1796053202.156846: gra: 3736 pixels above threshold within cell, 87 granules detected (cell 561226e3)
+1796053202.160867: dnd: MAD spot threshold=0.000, raw spots detected=0
+1796053202.161401: dnd: 0 pixels above threshold within cell, 0 granules detected (cell 561226e3)
+1796053202.173664: Processing sample: b95950d6__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-3
+1796053202.173671: Assigned condition: CTRL
+1796053202.173755: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-3.tif
+1796053202.176002: Projected image shape: (3, 256, 256)
+1796053202.176717: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/b95950d6__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-3/masks
+1796053202.182213: Cell mean NLS intensity (normalization factor): 3031.2737
+1796053202.185143: gra: MAD spot threshold=9.879, raw spots detected=46
+1796053202.1862001: gra: 2482 pixels above threshold within cell, 36 granules detected (cell b95950d6)
+1796053202.190283: dnd: MAD spot threshold=9.892, raw spots detected=66
+1796053202.1914291: dnd: 3477 pixels above threshold within cell, 51 granules detected (cell b95950d6)
+1796053202.204968: Processing sample: 26fb6d83__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-3_merged
+1796053202.2049751: Assigned condition: TMD
+1796053202.205056: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-3_merged.tif
+1796053202.208027: Projected image shape: (3, 300, 300)
+1796053202.2088661: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/26fb6d83__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-3_merged/masks
+1796053202.2159512: Cell mean NLS intensity (normalization factor): 469.9488
+1796053202.219788: gra: MAD spot threshold=6.090, raw spots detected=63
+1796053202.221211: gra: 1577 pixels above threshold within cell, 60 granules detected (cell 26fb6d83)
+1796053202.2263181: dnd: MAD spot threshold=5.999, raw spots detected=85
+1796053202.227859: dnd: 2926 pixels above threshold within cell, 85 granules detected (cell 26fb6d83)
+1796053202.2444868: Processing sample: 72ef7cac__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-15_merged
+1796053202.244494: Assigned condition: KD
+1796053202.244593: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-15_merged.tif
+1796053202.247524: Projected image shape: (3, 300, 300)
+1796053202.24851: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/72ef7cac__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-15_merged/masks
+1796053202.255719: Cell mean NLS intensity (normalization factor): 603.7355
+1796053202.259121: gra: MAD spot threshold=7.815, raw spots detected=60
+1796053202.260448: gra: 4804 pixels above threshold within cell, 52 granules detected (cell 72ef7cac)
+1796053202.265823: dnd: MAD spot threshold=6.193, raw spots detected=74
+1796053202.267241: dnd: 2961 pixels above threshold within cell, 72 granules detected (cell 72ef7cac)
+1796053202.2838159: Processing sample: eeb30bdd__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-10_merged
+1796053202.283823: Assigned condition: TMD
+1796053202.283913: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-10_merged.tif
+1796053202.28686: Projected image shape: (3, 300, 300)
+1796053202.287783: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/eeb30bdd__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-10_merged/masks
+1796053202.295073: Cell mean NLS intensity (normalization factor): 2213.3106
+1796053202.2985651: gra: MAD spot threshold=9.529, raw spots detected=87
+1796053202.3000572: gra: 2780 pixels above threshold within cell, 75 granules detected (cell eeb30bdd)
+1796053202.3054771: dnd: MAD spot threshold=7.458, raw spots detected=87
+1796053202.30708: dnd: 5329 pixels above threshold within cell, 85 granules detected (cell eeb30bdd)
+1796053202.323851: Processing sample: 17bb1d16__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-5
+1796053202.323858: Assigned condition: CTRL
+1796053202.323947: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-5.tif
+1796053202.3261828: Projected image shape: (3, 256, 256)
+1796053202.327404: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/17bb1d16__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-5/masks
+1796053202.333159: Cell mean NLS intensity (normalization factor): 420.2371
+1796053202.335798: gra: MAD spot threshold=7.849, raw spots detected=50
+1796053202.336925: gra: 3874 pixels above threshold within cell, 49 granules detected (cell 17bb1d16)
+1796053202.3410041: dnd: MAD spot threshold=7.022, raw spots detected=56
+1796053202.342176: dnd: 3424 pixels above threshold within cell, 56 granules detected (cell 17bb1d16)
+1796053202.355916: Processing sample: ad9818d3__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-7_merged
+1796053202.355923: Assigned condition: TMD
+1796053202.356021: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-7_merged.tif
+1796053202.35907: Projected image shape: (3, 300, 300)
+1796053202.35992: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/ad9818d3__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-7_merged/masks
+1796053202.367142: Cell mean NLS intensity (normalization factor): 526.6670
+1796053202.370555: gra: MAD spot threshold=5.757, raw spots detected=27
+1796053202.371548: gra: 983 pixels above threshold within cell, 22 granules detected (cell ad9818d3)
+1796053202.376312: dnd: MAD spot threshold=5.287, raw spots detected=57
+1796053202.377544: dnd: 1701 pixels above threshold within cell, 55 granules detected (cell ad9818d3)
+1796053202.394814: Processing sample: 87b45953__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_Tdrd7a-KD-1
+1796053202.3948212: Assigned condition: KD
+1796053202.394925: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_Tdrd7a-KD-1.tif
+1796053202.3965728: Projected image shape: (2, 256, 256)
+1796053202.3972769: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/87b45953__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_Tdrd7a-KD-1/masks
+1796053202.402873: Cell mean NLS intensity (normalization factor): 7483.6011
+1796053202.405392: gra: MAD spot threshold=12.058, raw spots detected=108
+1796053202.4065511: gra: 2093 pixels above threshold within cell, 62 granules detected (cell 87b45953)
+1796053202.4100769: dnd: MAD spot threshold=0.000, raw spots detected=0
+1796053202.410593: dnd: 0 pixels above threshold within cell, 0 granules detected (cell 87b45953)
+1796053202.4225888: Processing sample: 05d5685f__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-10_merged
+1796053202.422596: Assigned condition: CTRL
+1796053202.422674: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-10_merged.tif
+1796053202.425643: Projected image shape: (3, 300, 300)
+1796053202.4265049: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/05d5685f__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-10_merged/masks
+1796053202.433648: Cell mean NLS intensity (normalization factor): 872.4961
+1796053202.437043: gra: MAD spot threshold=7.642, raw spots detected=50
+1796053202.4389: gra: 3333 pixels above threshold within cell, 41 granules detected (cell 05d5685f)
+1796053202.443597: dnd: MAD spot threshold=7.310, raw spots detected=75
+1796053202.445035: dnd: 4099 pixels above threshold within cell, 70 granules detected (cell 05d5685f)
+1796053202.461451: Processing sample: dbc85d83__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-1
+1796053202.461458: Assigned condition: KD
+1796053202.4615529: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-1.tif
+1796053202.463794: Projected image shape: (3, 256, 256)
+1796053202.464446: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/dbc85d83__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-1/masks
+1796053202.469901: Cell mean NLS intensity (normalization factor): 1489.0328
+1796053202.472397: gra: MAD spot threshold=10.291, raw spots detected=49
+1796053202.473335: gra: 1701 pixels above threshold within cell, 32 granules detected (cell dbc85d83)
+1796053202.476931: dnd: MAD spot threshold=9.160, raw spots detected=59
+1796053202.4779131: dnd: 2290 pixels above threshold within cell, 42 granules detected (cell dbc85d83)
+1796053202.491387: Processing sample: c0a4ce0f__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-1
+1796053202.491394: Assigned condition: CTRL
+1796053202.4914718: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-1.tif
+1796053202.493711: Projected image shape: (3, 256, 256)
+1796053202.494408: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/c0a4ce0f__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-1/masks
+1796053202.49992: Cell mean NLS intensity (normalization factor): 3427.2015
+1796053202.502581: gra: MAD spot threshold=9.459, raw spots detected=53
+1796053202.503691: gra: 2963 pixels above threshold within cell, 53 granules detected (cell c0a4ce0f)
+1796053202.5077708: dnd: MAD spot threshold=8.823, raw spots detected=75
+1796053202.5090618: dnd: 3772 pixels above threshold within cell, 75 granules detected (cell c0a4ce0f)
+1796053202.523114: Processing sample: b1fce3da__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-10_merged
+1796053202.5231209: Assigned condition: KD
+1796053202.523205: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-10_merged.tif
+1796053202.526189: Projected image shape: (3, 300, 300)
+1796053202.526978: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/b1fce3da__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-10_merged/masks
+1796053202.533889: Cell mean NLS intensity (normalization factor): 1681.7061
+1796053202.53725: gra: MAD spot threshold=7.105, raw spots detected=42
+1796053202.538315: gra: 1173 pixels above threshold within cell, 32 granules detected (cell b1fce3da)
+1796053202.542826: dnd: MAD spot threshold=6.420, raw spots detected=67
+1796053202.544179: dnd: 3771 pixels above threshold within cell, 63 granules detected (cell b1fce3da)
+1796053202.561274: Processing sample: e9400432__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-14_merged
+1796053202.561281: Assigned condition: KD
+1796053202.561384: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-14_merged.tif
+1796053202.564418: Projected image shape: (3, 300, 300)
+1796053202.565332: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/e9400432__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-14_merged/masks
+1796053202.572795: Cell mean NLS intensity (normalization factor): 343.7338
+1796053202.576299: gra: MAD spot threshold=7.902, raw spots detected=47
+1796053202.5775402: gra: 2439 pixels above threshold within cell, 44 granules detected (cell e9400432)
+1796053202.582634: dnd: MAD spot threshold=4.981, raw spots detected=21
+1796053202.583574: dnd: 883 pixels above threshold within cell, 21 granules detected (cell e9400432)
+1796053202.597688: Processing sample: d4d6a566__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-2
+1796053202.597696: Assigned condition: KD
+1796053202.5977962: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-2.tif
+1796053202.6000881: Projected image shape: (3, 256, 256)
+1796053202.600798: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/d4d6a566__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-2/masks
+1796053202.6064582: Cell mean NLS intensity (normalization factor): 1416.3017
+1796053202.6092968: gra: MAD spot threshold=10.995, raw spots detected=47
+1796053202.6103182: gra: 3001 pixels above threshold within cell, 39 granules detected (cell d4d6a566)
+1796053202.614126: dnd: MAD spot threshold=8.899, raw spots detected=61
+1796053202.615179: dnd: 2737 pixels above threshold within cell, 46 granules detected (cell d4d6a566)
+1796053202.6285598: Processing sample: 0f426844__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-1_merged
+1796053202.628567: Assigned condition: TMD
+1796053202.62866: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-1_merged.tif
+1796053202.631593: Projected image shape: (3, 300, 300)
+1796053202.6323578: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/0f426844__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-1_merged/masks
+1796053202.63939: Cell mean NLS intensity (normalization factor): 306.6099
+1796053202.642688: gra: MAD spot threshold=6.923, raw spots detected=31
+1796053202.643662: gra: 2352 pixels above threshold within cell, 20 granules detected (cell 0f426844)
+1796053202.6479812: dnd: MAD spot threshold=5.068, raw spots detected=36
+1796053202.648958: dnd: 711 pixels above threshold within cell, 31 granules detected (cell 0f426844)
+1796053202.664924: Processing sample: 7efdedf0__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-6_merged
+1796053202.664931: Assigned condition: CTRL
+1796053202.665026: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-6_merged.tif
+1796053202.667997: Projected image shape: (3, 300, 300)
+1796053202.66889: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/7efdedf0__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-6_merged/masks
+1796053202.676567: Cell mean NLS intensity (normalization factor): 265.1453
+1796053202.680109: gra: MAD spot threshold=6.081, raw spots detected=56
+1796053202.681364: gra: 2640 pixels above threshold within cell, 45 granules detected (cell 7efdedf0)
+1796053202.6864: dnd: MAD spot threshold=5.582, raw spots detected=63
+1796053202.6878269: dnd: 1845 pixels above threshold within cell, 57 granules detected (cell 7efdedf0)
+1796053202.703975: Processing sample: efec9088__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-2_merged
+1796053202.703982: Assigned condition: CTRL
+1796053202.704074: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-2_merged.tif
+1796053202.707049: Projected image shape: (3, 300, 300)
+1796053202.707835: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/efec9088__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-2_merged/masks
+1796053202.7150779: Cell mean NLS intensity (normalization factor): 519.8473
+1796053202.7186592: gra: MAD spot threshold=8.090, raw spots detected=28
+1796053202.719753: gra: 3097 pixels above threshold within cell, 26 granules detected (cell efec9088)
+1796053202.7243881: dnd: MAD spot threshold=6.216, raw spots detected=51
+1796053202.725627: dnd: 2763 pixels above threshold within cell, 51 granules detected (cell efec9088)
+1796053202.741709: Processing sample: c24ed266__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-2
+1796053202.741716: Assigned condition: CTRL
+1796053202.741809: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-2.tif
+1796053202.743406: Projected image shape: (2, 256, 256)
+1796053202.744193: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/c24ed266__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO1_Control-2/masks
+1796053202.74987: Cell mean NLS intensity (normalization factor): 6708.5138
+1796053202.752349: gra: MAD spot threshold=9.559, raw spots detected=82
+1796053202.753751: gra: 4882 pixels above threshold within cell, 81 granules detected (cell c24ed266)
+1796053202.757681: dnd: MAD spot threshold=0.000, raw spots detected=0
+1796053202.75822: dnd: 0 pixels above threshold within cell, 0 granules detected (cell c24ed266)
+1796053202.7703512: Processing sample: fca55987__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-11_merged
+1796053202.770359: Assigned condition: TMD
+1796053202.770443: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-11_merged.tif
+1796053202.7739031: Projected image shape: (3, 300, 300)
+1796053202.774691: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/fca55987__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-11_merged/masks
+1796053202.782132: Cell mean NLS intensity (normalization factor): 1945.7797
+1796053202.785562: gra: MAD spot threshold=8.209, raw spots detected=56
+1796053202.786985: gra: 2514 pixels above threshold within cell, 55 granules detected (cell fca55987)
+1796053202.7920032: dnd: MAD spot threshold=7.203, raw spots detected=98
+1796053202.793638: dnd: 4402 pixels above threshold within cell, 97 granules detected (cell fca55987)
+1796053202.8106549: Processing sample: c64405e8__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-6
+1796053202.8106618: Assigned condition: KD
+1796053202.810753: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-6.tif
+1796053202.8129978: Projected image shape: (3, 256, 256)
+1796053202.8136551: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/c64405e8__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-6/masks
+1796053202.818976: Cell mean NLS intensity (normalization factor): 1024.0086
+1796053202.821464: gra: MAD spot threshold=7.602, raw spots detected=48
+1796053202.8224618: gra: 2165 pixels above threshold within cell, 42 granules detected (cell c64405e8)
+1796053202.826373: dnd: MAD spot threshold=6.700, raw spots detected=52
+1796053202.827441: dnd: 2592 pixels above threshold within cell, 51 granules detected (cell c64405e8)
+1796053202.840891: Processing sample: 03a96844__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-2_merged
+1796053202.840898: Assigned condition: TMD
+1796053202.840978: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-2_merged.tif
+1796053202.843921: Projected image shape: (3, 300, 300)
+1796053202.844664: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/03a96844__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-2_merged/masks
+1796053202.85153: Cell mean NLS intensity (normalization factor): 281.3855
+1796053202.8549309: gra: MAD spot threshold=7.941, raw spots detected=41
+1796053202.855873: gra: 1329 pixels above threshold within cell, 21 granules detected (cell 03a96844)
+1796053202.860286: dnd: MAD spot threshold=5.196, raw spots detected=24
+1796053202.8612301: dnd: 655 pixels above threshold within cell, 22 granules detected (cell 03a96844)
+1796053202.876514: Processing sample: 2ae2e8e2__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-7
+1796053202.8765209: Assigned condition: KD
+1796053202.8766122: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-7.tif
+1796053202.87886: Projected image shape: (3, 256, 256)
+1796053202.8795562: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/2ae2e8e2__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-7/masks
+1796053202.885775: Cell mean NLS intensity (normalization factor): 952.7236
+1796053202.888392: gra: MAD spot threshold=9.071, raw spots detected=70
+1796053202.889751: gra: 2636 pixels above threshold within cell, 68 granules detected (cell 2ae2e8e2)
+1796053202.893978: dnd: MAD spot threshold=7.012, raw spots detected=70
+1796053202.895187: dnd: 3007 pixels above threshold within cell, 66 granules detected (cell 2ae2e8e2)
+1796053202.908798: Processing sample: bb286814__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-6_merged
+1796053202.9088051: Assigned condition: KD
+1796053202.9089: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-6_merged.tif
+1796053202.911894: Projected image shape: (3, 300, 300)
+1796053202.912726: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/bb286814__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-6_merged/masks
+1796053202.920127: Cell mean NLS intensity (normalization factor): 297.1128
+1796053202.9235451: gra: MAD spot threshold=5.451, raw spots detected=40
+1796053202.9246342: gra: 1887 pixels above threshold within cell, 33 granules detected (cell bb286814)
+1796053202.929416: dnd: MAD spot threshold=4.800, raw spots detected=25
+1796053202.9303172: dnd: 352 pixels above threshold within cell, 22 granules detected (cell bb286814)
+1796053202.945816: Processing sample: 05ae5453__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-5_merged
+1796053202.945823: Assigned condition: TMD
+1796053202.9459121: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-5_merged.tif
+1796053202.948886: Projected image shape: (3, 300, 300)
+1796053202.9496808: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/05ae5453__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-5_merged/masks
+1796053202.956877: Cell mean NLS intensity (normalization factor): 518.7722
+1796053202.960293: gra: MAD spot threshold=6.027, raw spots detected=52
+1796053202.961504: gra: 1935 pixels above threshold within cell, 46 granules detected (cell 05ae5453)
+1796053202.966499: dnd: MAD spot threshold=5.606, raw spots detected=70
+1796053202.967844: dnd: 2176 pixels above threshold within cell, 67 granules detected (cell 05ae5453)
+1796053202.984032: Processing sample: 99a72008__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-2
+1796053202.98404: Assigned condition: CTRL
+1796053202.984127: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-2.tif
+1796053202.9881668: Projected image shape: (3, 256, 256)
+1796053202.988845: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/99a72008__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-2/masks
+1796053202.994386: Cell mean NLS intensity (normalization factor): 1205.7361
+1796053202.99701: gra: MAD spot threshold=7.696, raw spots detected=43
+1796053202.998037: gra: 2540 pixels above threshold within cell, 40 granules detected (cell 99a72008)
+1796053203.002017: dnd: MAD spot threshold=8.175, raw spots detected=62
+1796053203.003188: dnd: 3097 pixels above threshold within cell, 62 granules detected (cell 99a72008)
+1796053203.016732: Processing sample: e73524af__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-12
+1796053203.01674: Assigned condition: TMD
+1796053203.016834: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-12.tif
+1796053203.019079: Projected image shape: (3, 256, 256)
+1796053203.019784: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/e73524af__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-12/masks
+1796053203.02532: Cell mean NLS intensity (normalization factor): 1411.7031
+1796053203.0279381: gra: MAD spot threshold=8.574, raw spots detected=63
+1796053203.0290968: gra: 2785 pixels above threshold within cell, 60 granules detected (cell e73524af)
+1796053203.033419: dnd: MAD spot threshold=7.219, raw spots detected=74
+1796053203.034724: dnd: 3368 pixels above threshold within cell, 65 granules detected (cell e73524af)
+1796053203.048429: Processing sample: f7b7fdc8__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-13_merged
+1796053203.048436: Assigned condition: KD
+1796053203.048525: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-13_merged.tif
+1796053203.051488: Projected image shape: (3, 300, 300)
+1796053203.052308: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/f7b7fdc8__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-13_merged/masks
+1796053203.059485: Cell mean NLS intensity (normalization factor): 296.1139
+1796053203.062845: gra: MAD spot threshold=7.485, raw spots detected=32
+1796053203.063884: gra: 1561 pixels above threshold within cell, 27 granules detected (cell f7b7fdc8)
+1796053203.068574: dnd: MAD spot threshold=5.130, raw spots detected=27
+1796053203.0695171: dnd: 1156 pixels above threshold within cell, 23 granules detected (cell f7b7fdc8)
+1796053203.085014: Processing sample: fb816586__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-11_merged
+1796053203.085021: Assigned condition: KD
+1796053203.0851111: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-11_merged.tif
+1796053203.088088: Projected image shape: (3, 300, 300)
+1796053203.088869: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/fb816586__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-11_merged/masks
+1796053203.095883: Cell mean NLS intensity (normalization factor): 326.6393
+1796053203.099453: gra: MAD spot threshold=6.401, raw spots detected=43
+1796053203.1006: gra: 2928 pixels above threshold within cell, 35 granules detected (cell fb816586)
+1796053203.10548: dnd: MAD spot threshold=5.323, raw spots detected=41
+1796053203.106658: dnd: 2122 pixels above threshold within cell, 40 granules detected (cell fb816586)
+1796053203.1224709: Processing sample: 91a87aab__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-7_merged
+1796053203.1224809: Assigned condition: CTRL
+1796053203.122574: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-7_merged.tif
+1796053203.125351: Projected image shape: (3, 300, 300)
+1796053203.126136: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/91a87aab__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-7_merged/masks
+1796053203.133296: Cell mean NLS intensity (normalization factor): 422.6850
+1796053203.136578: gra: MAD spot threshold=7.968, raw spots detected=74
+1796053203.137658: gra: 2503 pixels above threshold within cell, 32 granules detected (cell 91a87aab)
+1796053203.14237: dnd: MAD spot threshold=6.219, raw spots detected=70
+1796053203.143797: dnd: 2417 pixels above threshold within cell, 61 granules detected (cell 91a87aab)
+1796053203.160286: Processing sample: 5bb0296f__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-5_merged
+1796053203.160293: Assigned condition: KD
+1796053203.160383: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-5_merged.tif
+1796053203.163337: Projected image shape: (3, 300, 300)
+1796053203.164086: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/5bb0296f__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-5_merged/masks
+1796053203.171238: Cell mean NLS intensity (normalization factor): 240.4921
+1796053203.1745121: gra: MAD spot threshold=7.844, raw spots detected=54
+1796053203.175702: gra: 2099 pixels above threshold within cell, 45 granules detected (cell 5bb0296f)
+1796053203.180665: dnd: MAD spot threshold=5.180, raw spots detected=41
+1796053203.181738: dnd: 1137 pixels above threshold within cell, 40 granules detected (cell 5bb0296f)
+1796053203.195682: Processing sample: ff613831__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-4_merged
+1796053203.195689: Assigned condition: CTRL
+1796053203.195782: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-4_merged.tif
+1796053203.1987479: Projected image shape: (3, 300, 300)
+1796053203.199509: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/ff613831__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-4_merged/masks
+1796053203.206634: Cell mean NLS intensity (normalization factor): 271.1159
+1796053203.210038: gra: MAD spot threshold=4.789, raw spots detected=49
+1796053203.211315: gra: 3232 pixels above threshold within cell, 49 granules detected (cell ff613831)
+1796053203.216506: dnd: MAD spot threshold=5.070, raw spots detected=52
+1796053203.2177322: dnd: 1670 pixels above threshold within cell, 52 granules detected (cell ff613831)
+1796053203.233738: Processing sample: 1dd56d8b__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-8_merged
+1796053203.2337458: Assigned condition: CTRL
+1796053203.233851: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-8_merged.tif
+1796053203.236814: Projected image shape: (3, 300, 300)
+1796053203.237513: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/1dd56d8b__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-8_merged/masks
+1796053203.2445471: Cell mean NLS intensity (normalization factor): 244.1062
+1796053203.248074: gra: MAD spot threshold=5.952, raw spots detected=93
+1796053203.24946: gra: 2302 pixels above threshold within cell, 53 granules detected (cell 1dd56d8b)
+1796053203.254559: dnd: MAD spot threshold=4.947, raw spots detected=40
+1796053203.255548: dnd: 438 pixels above threshold within cell, 29 granules detected (cell 1dd56d8b)
+1796053203.269234: Processing sample: 531b09de__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-2
+1796053203.269241: Assigned condition: TMD
+1796053203.26933: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-2.tif
+1796053203.270981: Projected image shape: (2, 256, 256)
+1796053203.271669: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/531b09de__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-2/masks
+1796053203.277121: Cell mean NLS intensity (normalization factor): 8591.4916
+1796053203.279677: gra: MAD spot threshold=12.082, raw spots detected=82
+1796053203.280909: gra: 4231 pixels above threshold within cell, 64 granules detected (cell 531b09de)
+1796053203.284514: dnd: MAD spot threshold=0.000, raw spots detected=0
+1796053203.285033: dnd: 0 pixels above threshold within cell, 0 granules detected (cell 531b09de)
+1796053203.297157: Processing sample: b2668dd8__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-13_merged
+1796053203.297164: Assigned condition: CTRL
+1796053203.297245: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-13_merged.tif
+1796053203.3001971: Projected image shape: (3, 300, 300)
+1796053203.301006: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/b2668dd8__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-13_merged/masks
+1796053203.308064: Cell mean NLS intensity (normalization factor): 323.5843
+1796053203.311469: gra: MAD spot threshold=8.334, raw spots detected=101
+1796053203.3126101: gra: 2291 pixels above threshold within cell, 37 granules detected (cell b2668dd8)
+1796053203.317135: dnd: MAD spot threshold=6.245, raw spots detected=86
+1796053203.318249: dnd: 1154 pixels above threshold within cell, 41 granules detected (cell b2668dd8)
+1796053203.334592: Processing sample: 2b20e1be__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-1_merged
+1796053203.334599: Assigned condition: KD
+1796053203.3346932: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-1_merged.tif
+1796053203.337636: Projected image shape: (3, 300, 300)
+1796053203.338429: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/2b20e1be__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-1_merged/masks
+1796053203.345841: Cell mean NLS intensity (normalization factor): 1890.0617
+1796053203.349154: gra: MAD spot threshold=5.100, raw spots detected=60
+1796053203.350562: gra: 3067 pixels above threshold within cell, 50 granules detected (cell 2b20e1be)
+1796053203.35568: dnd: MAD spot threshold=6.226, raw spots detected=66
+1796053203.357069: dnd: 3736 pixels above threshold within cell, 66 granules detected (cell 2b20e1be)
+1796053203.37345: Processing sample: 86b1b2ba__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-9_merged
+1796053203.373457: Assigned condition: TMD
+1796053203.373548: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-9_merged.tif
+1796053203.376491: Projected image shape: (3, 300, 300)
+1796053203.37725: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/86b1b2ba__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-9_merged/masks
+1796053203.3842041: Cell mean NLS intensity (normalization factor): 592.8579
+1796053203.387629: gra: MAD spot threshold=6.376, raw spots detected=78
+1796053203.389079: gra: 2534 pixels above threshold within cell, 76 granules detected (cell 86b1b2ba)
+1796053203.3945658: dnd: MAD spot threshold=5.870, raw spots detected=72
+1796053203.396071: dnd: 3032 pixels above threshold within cell, 72 granules detected (cell 86b1b2ba)
+1796053203.412467: Processing sample: b7217c8c__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-3
+1796053203.4124742: Assigned condition: TMD
+1796053203.412571: Raw image: 2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-3.tif
+1796053203.41427: Projected image shape: (2, 256, 256)
+1796053203.4150012: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/b7217c8c__2025-09-15_SD2_63x_bin1_ABTL_24hpf_E908_E122_MO27_TMD-Tdrd7a-3/masks
+1796053203.420692: Cell mean NLS intensity (normalization factor): 881.2498
+1796053203.4234052: gra: MAD spot threshold=7.210, raw spots detected=28
+1796053203.424316: gra: 3283 pixels above threshold within cell, 27 granules detected (cell b7217c8c)
+1796053203.4272609: dnd: MAD spot threshold=0.000, raw spots detected=0
+1796053203.427763: dnd: 0 pixels above threshold within cell, 0 granules detected (cell b7217c8c)
+1796053203.440346: Processing sample: 687c20f3__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-5_merged
+1796053203.440353: Assigned condition: CTRL
+1796053203.440442: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-5_merged.tif
+1796053203.443397: Projected image shape: (3, 300, 300)
+1796053203.44413: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/687c20f3__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-5_merged/masks
+1796053203.451329: Cell mean NLS intensity (normalization factor): 380.5241
+1796053203.4548411: gra: MAD spot threshold=6.771, raw spots detected=70
+1796053203.456037: gra: 2883 pixels above threshold within cell, 42 granules detected (cell 687c20f3)
+1796053203.4609668: dnd: MAD spot threshold=5.856, raw spots detected=59
+1796053203.462193: dnd: 2062 pixels above threshold within cell, 52 granules detected (cell 687c20f3)
+1796053203.478049: Processing sample: 9156340d__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-6
+1796053203.478056: Assigned condition: TMD
+1796053203.478148: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-6.tif
+1796053203.480417: Projected image shape: (3, 256, 256)
+1796053203.481067: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/9156340d__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-6/masks
+1796053203.486602: Cell mean NLS intensity (normalization factor): 9680.3240
+1796053203.4892302: gra: MAD spot threshold=12.864, raw spots detected=99
+1796053203.490773: gra: 4005 pixels above threshold within cell, 89 granules detected (cell 9156340d)
+1796053203.495358: dnd: MAD spot threshold=10.780, raw spots detected=64
+1796053203.496584: dnd: 4407 pixels above threshold within cell, 63 granules detected (cell 9156340d)
+1796053203.510305: Processing sample: 92dcdef1__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-4
+1796053203.5103118: Assigned condition: TMD
+1796053203.510392: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-4.tif
+1796053203.512622: Projected image shape: (3, 256, 256)
+1796053203.513354: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/92dcdef1__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-4/masks
+1796053203.51884: Cell mean NLS intensity (normalization factor): 7482.1548
+1796053203.521471: gra: MAD spot threshold=19.445, raw spots detected=114
+1796053203.522918: gra: 4554 pixels above threshold within cell, 90 granules detected (cell 92dcdef1)
+1796053203.527636: dnd: MAD spot threshold=17.468, raw spots detected=107
+1796053203.529058: dnd: 4459 pixels above threshold within cell, 77 granules detected (cell 92dcdef1)
+1796053203.5440278: Processing sample: 8a380588__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-8_merged
+1796053203.544035: Assigned condition: TMD
+1796053203.544124: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-8_merged.tif
+1796053203.547103: Projected image shape: (3, 300, 300)
+1796053203.54788: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/8a380588__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-8_merged/masks
+1796053203.555146: Cell mean NLS intensity (normalization factor): 628.3379
+1796053203.558368: gra: MAD spot threshold=5.210, raw spots detected=84
+1796053203.5598269: gra: 2158 pixels above threshold within cell, 77 granules detected (cell 8a380588)
+1796053203.565274: dnd: MAD spot threshold=5.766, raw spots detected=78
+1796053203.567832: dnd: 2265 pixels above threshold within cell, 77 granules detected (cell 8a380588)
+1796053203.5842519: Processing sample: 6e822573__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-1
+1796053203.584259: Assigned condition: TMD
+1796053203.584362: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-1.tif
+1796053203.586647: Projected image shape: (3, 256, 256)
+1796053203.587323: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/6e822573__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-1/masks
+1796053203.592951: Cell mean NLS intensity (normalization factor): 961.7154
+1796053203.5954869: gra: MAD spot threshold=6.588, raw spots detected=52
+1796053203.596576: gra: 2013 pixels above threshold within cell, 52 granules detected (cell 6e822573)
+1796053203.600564: dnd: MAD spot threshold=7.021, raw spots detected=58
+1796053203.601683: dnd: 2549 pixels above threshold within cell, 58 granules detected (cell 6e822573)
+1796053203.615235: Processing sample: 343be66c__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-15
+1796053203.615242: Assigned condition: TMD
+1796053203.615325: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-15.tif
+1796053203.617553: Projected image shape: (3, 256, 256)
+1796053203.61818: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/343be66c__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-15/masks
+1796053203.623643: Cell mean NLS intensity (normalization factor): 2451.3902
+1796053203.626275: gra: MAD spot threshold=7.796, raw spots detected=79
+1796053203.627546: gra: 2651 pixels above threshold within cell, 74 granules detected (cell 343be66c)
+1796053203.6318989: dnd: MAD spot threshold=7.948, raw spots detected=53
+1796053203.633004: dnd: 3570 pixels above threshold within cell, 50 granules detected (cell 343be66c)
+1796053203.646379: Processing sample: 924f24e2__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-12_merged
+1796053203.646386: Assigned condition: KD
+1796053203.6464682: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-12_merged.tif
+1796053203.649981: Projected image shape: (3, 300, 300)
+1796053203.650789: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/924f24e2__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27-12_merged/masks
+1796053203.65786: Cell mean NLS intensity (normalization factor): 307.4090
+1796053203.661493: gra: MAD spot threshold=7.631, raw spots detected=52
+1796053203.662569: gra: 1491 pixels above threshold within cell, 31 granules detected (cell 924f24e2)
+1796053203.66731: dnd: MAD spot threshold=6.094, raw spots detected=58
+1796053203.668469: dnd: 1198 pixels above threshold within cell, 30 granules detected (cell 924f24e2)
+1796053203.684011: Processing sample: 28274f7f__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-4_merged
+1796053203.6840189: Assigned condition: TMD
+1796053203.6841118: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-4_merged.tif
+1796053203.6870599: Projected image shape: (3, 300, 300)
+1796053203.6878028: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/28274f7f__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-4_merged/masks
+1796053203.69489: Cell mean NLS intensity (normalization factor): 450.4875
+1796053203.698247: gra: MAD spot threshold=5.846, raw spots detected=38
+1796053203.699316: gra: 1506 pixels above threshold within cell, 32 granules detected (cell 28274f7f)
+1796053203.704012: dnd: MAD spot threshold=5.787, raw spots detected=36
+1796053203.705076: dnd: 1522 pixels above threshold within cell, 35 granules detected (cell 28274f7f)
+1796053203.720747: Processing sample: 18c8c363__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-3_merged
+1796053203.720754: Assigned condition: CTRL
+1796053203.720842: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-3_merged.tif
+1796053203.72381: Projected image shape: (3, 300, 300)
+1796053203.724612: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/18c8c363__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-3_merged/masks
+1796053203.73173: Cell mean NLS intensity (normalization factor): 1374.9336
+1796053203.735154: gra: MAD spot threshold=4.906, raw spots detected=85
+1796053203.736562: gra: 3162 pixels above threshold within cell, 68 granules detected (cell 18c8c363)
+1796053203.741932: dnd: MAD spot threshold=7.940, raw spots detected=95
+1796053203.743547: dnd: 5816 pixels above threshold within cell, 85 granules detected (cell 18c8c363)
+1796053203.760448: Processing sample: bb026a4a__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-6_merged
+1796053203.760455: Assigned condition: TMD
+1796053203.761152: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-6_merged.tif
+1796053203.7641459: Projected image shape: (3, 300, 300)
+1796053203.764977: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/bb026a4a__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-6_merged/masks
+1796053203.772248: Cell mean NLS intensity (normalization factor): 379.8229
+1796053203.7759318: gra: MAD spot threshold=5.642, raw spots detected=49
+1796053203.777119: gra: 1311 pixels above threshold within cell, 46 granules detected (cell bb026a4a)
+1796053203.782082: dnd: MAD spot threshold=5.202, raw spots detected=53
+1796053203.7832818: dnd: 1176 pixels above threshold within cell, 52 granules detected (cell bb026a4a)
+1796053203.799131: Processing sample: f9fb3cc5__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-13_merged
+1796053203.799139: Assigned condition: TMD
+1796053203.799235: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-13_merged.tif
+1796053203.802204: Projected image shape: (3, 300, 300)
+1796053203.8029618: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/f9fb3cc5__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO27_TMD-Tdrd7a-13_merged/masks
+1796053203.810078: Cell mean NLS intensity (normalization factor): 304.4271
+1796053203.813739: gra: MAD spot threshold=7.844, raw spots detected=0
+1796053203.8143868: gra: 0 pixels above threshold within cell, 0 granules detected (cell f9fb3cc5)
+1796053203.817627: dnd: MAD spot threshold=5.558, raw spots detected=45
+1796053203.818676: dnd: 1294 pixels above threshold within cell, 35 granules detected (cell f9fb3cc5)
+1796053203.83273: Processing sample: 22af3639__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-4
+1796053203.832737: Assigned condition: CTRL
+1796053203.832831: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-4.tif
+1796053203.835076: Projected image shape: (3, 256, 256)
+1796053203.835758: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/22af3639__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO1_Control-4/masks
+1796053203.841235: Cell mean NLS intensity (normalization factor): 1086.9135
+1796053203.8437278: gra: MAD spot threshold=12.265, raw spots detected=58
+1796053203.844794: gra: 2704 pixels above threshold within cell, 46 granules detected (cell 22af3639)
+1796053203.8488379: dnd: MAD spot threshold=10.572, raw spots detected=66
+1796053203.849983: dnd: 3085 pixels above threshold within cell, 59 granules detected (cell 22af3639)
+1796053203.863481: Processing sample: 0d577821__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-5
+1796053203.863487: Assigned condition: KD
+1796053203.863582: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-5.tif
+1796053203.865814: Projected image shape: (3, 256, 256)
+1796053203.866622: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/0d577821__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_Tdrd7a-KD-5/masks
+1796053203.872279: Cell mean NLS intensity (normalization factor): 1544.4606
+1796053203.874783: gra: MAD spot threshold=16.519, raw spots detected=45
+1796053203.8756962: gra: 2374 pixels above threshold within cell, 30 granules detected (cell 0d577821)
+1796053203.879204: dnd: MAD spot threshold=14.377, raw spots detected=76
+1796053203.880228: dnd: 2474 pixels above threshold within cell, 46 granules detected (cell 0d577821)
+1796053203.893868: Processing sample: 720bbc52__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-9_merged
+1796053203.893875: Assigned condition: CTRL
+1796053203.8939662: Raw image: 2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-9_merged.tif
+1796053203.8969631: Projected image shape: (3, 300, 300)
+1796053203.897774: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/720bbc52__2025-11-05_SD2_63X_gra-GFP_F115_B465_24hpf_MO1-9_merged/masks
+1796053203.904978: Cell mean NLS intensity (normalization factor): 292.2349
+1796053203.908152: gra: MAD spot threshold=5.867, raw spots detected=57
+1796053203.909344: gra: 2861 pixels above threshold within cell, 42 granules detected (cell 720bbc52)
+1796053203.914485: dnd: MAD spot threshold=5.328, raw spots detected=42
+1796053203.915634: dnd: 2398 pixels above threshold within cell, 41 granules detected (cell 720bbc52)
+1796053203.931478: Processing sample: 353da5c0__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-14
+1796053203.931485: Assigned condition: TMD
+1796053203.931574: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-14.tif
+1796053203.9338188: Projected image shape: (3, 256, 256)
+1796053203.934515: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/353da5c0__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-14/masks
+1796053203.9401731: Cell mean NLS intensity (normalization factor): 2329.0706
+1796053203.9427788: gra: MAD spot threshold=6.713, raw spots detected=80
+1796053203.944033: gra: 2500 pixels above threshold within cell, 72 granules detected (cell 353da5c0)
+1796053203.94839: dnd: MAD spot threshold=8.114, raw spots detected=60
+1796053203.94957: dnd: 4057 pixels above threshold within cell, 57 granules detected (cell 353da5c0)
+1796053203.9631932: Processing sample: a2d0e9c6__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-2
+1796053203.9632: Assigned condition: TMD
+1796053203.963285: Raw image: 2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-2.tif
+1796053203.9655218: Projected image shape: (3, 256, 256)
+1796053203.966224: Loaded precomputed masks from /Users/icb_remote/Documents/JW/py/data/ePGCs_TMD-tdrd7a/a2d0e9c6__2025-09-17_SD2_63x_ABTL_24hpf_F115_B465_E908_MO27_TMD-Tdrd7a-2/masks
+1796053203.971626: Cell mean NLS intensity (normalization factor): 1025.8905
+1796053203.974335: gra: MAD spot threshold=7.812, raw spots detected=79
+1796053203.975625: gra: 2495 pixels above threshold within cell, 76 granules detected (cell a2d0e9c6)
+1796053203.979955: dnd: MAD spot threshold=7.163, raw spots detected=95
+1796053203.9814222: dnd: 3045 pixels above threshold within cell, 94 granules detected (cell a2d0e9c6)
+1796053206.515611: Saved contact sheet to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/contact_sheet_MAD.png
+1796053206.58033: Samples per condition: {'TMD': 33, 'CTRL': 25, 'KD': 24}
+1796053206.580332: Total pixel measurements collected: 420840
+1796053206.5803509: Saving pixel measurements to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/pixel_measurements.csv
+1796053207.275917: Total granule measurements collected: 8294
+1796053207.275934: Saving granule measurements to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/granule_measurements.csv
+1796053207.3096828: Saved per-cell measurements to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/cell_measurements.csv
+1796053207.3111591: Representative pct_area (gra, CTRL): 5/25 cells in [0.897, 2.15]
+1796053207.3121989: Representative pct_area (gra, KD): 4/24 cells in [3.32, 5.04]
+1796053207.31317: Representative pct_area (gra, TMD): 6/32 cells in [9.65, 15.3]
+1796053207.3139021: Saved representative cell UIDs to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/representative_cells.yaml
+1796053207.388096: Saved GRA pixel-distance KDE to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/gra_distance_kde.png
+1796053207.4597151: Saved GRA granule-distance KDE to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/gra_granule_distance_kde.png
+1796053207.54029: Saved GRA edge-granule percentage plot to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/gra_edge_granule_percentage.png
+1796053208.226101: Saved per-cell measurement plot to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/cell_measurements.png
+1796053208.297663: Saved 42 pairwise condition comparisons (19 with p < 0.05, uncorrected) to /Users/icb_remote/Documents/JW/py/projects/20260811_ePGC_TMD-tdrd7a/output/condition_statistics.csv
+1796053208.297666: Finished processing 82 samples in 7.9s

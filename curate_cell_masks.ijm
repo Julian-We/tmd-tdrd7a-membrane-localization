@@ -26,7 +26,7 @@ MASK_NAME      = "cell.tif";
 ID_CHARS       = 8;              // how many characters of the name to show
 START_AT       = 1;              // resume: 1 = first sample, 5 = fifth, ...
 USE_BIOFORMATS = true;           // false -> plain open()
-PROJECT_Z      = false;          // true  -> max-project z-stacks first
+PROJECT_Z      = true;          // true  -> max-project z-stacks first
 AUTO_CONTRAST  = true;
 MAKE_BACKUP    = true;           // keep cell.tif.bak of the original mask
 BRUSH_SIZE     = 15;             // 0 = leave the current brush size alone

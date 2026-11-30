@@ -4,6 +4,7 @@ from time import time
 
 import matplotlib.pyplot as plt
 import pandas as pd
+import yaml
 
 import config as cfg
 from measure import (
@@ -11,6 +12,7 @@ from measure import (
     load_models,
     load_sample,
     measure_sample,
+    representative_cells,
     stat_datasets,
 )
 from plotting import (
@@ -21,7 +23,7 @@ from plotting import (
     plot_kdes,
 )
 from stats import pairwise_condition_stats
-from utils import logger, save_log
+from utils import logger, make_progress, save_log
 
 PIXEL_COLUMNS = [
     "cell_uid",
@@ -59,15 +61,19 @@ def main():
         len(samples), 3, figsize=(9, len(samples) * 3), squeeze=False
     )
     results_pixel, results_granules, results_cell = [], [], []
-    for sample_dir, ax_row in zip(samples, ax_sheet):
-        sample = load_sample(sample_dir, models)
-        pixel_dfs, granule_rows, cell_rows, ring_mask, labels_by_marker = (
-            measure_sample(sample)
-        )
-        results_pixel.extend(pixel_dfs)
-        results_granules.extend(granule_rows)
-        results_cell.extend(cell_rows)
-        draw_contact_row(ax_row, sample, ring_mask, labels_by_marker)
+    with make_progress() as progress:
+        task = progress.add_task("Measuring samples", total=len(samples))
+        for sample_dir, ax_row in zip(samples, ax_sheet):
+            progress.update(task, description=f"Measuring {sample_dir.name}")
+            sample = load_sample(sample_dir, models)
+            pixel_dfs, granule_rows, cell_rows, ring_mask, labels_by_marker = (
+                measure_sample(sample)
+            )
+            results_pixel.extend(pixel_dfs)
+            results_granules.extend(granule_rows)
+            results_cell.extend(cell_rows)
+            draw_contact_row(ax_row, sample, ring_mask, labels_by_marker)
+            progress.advance(task)
 
     contact_sheet_path = output_dir / f"contact_sheet_{cfg.MASK_METHOD}.png"
     fig_sheet.suptitle(f"Granule masks: {cfg.MASK_METHOD}")
@@ -104,6 +110,11 @@ def main():
     df_cell.to_csv(output_dir / "cell_measurements.csv", index=False)
     logger(f"Saved per-cell measurements to {output_dir / 'cell_measurements.csv'}")
 
+    representative_path = output_dir / "representative_cells.yaml"
+    with open(representative_path, "w") as f:
+        yaml.safe_dump(representative_cells(df_ring, df_cell), f, sort_keys=False)
+    logger(f"Saved representative cell UIDs to {representative_path}")
+
     present = set(df_ring.get("condition", [])) | set(df_cell.get("condition", []))
     condition_order = [c for c in cfg.CONDITION_ORDER if c in present]
 
@@ -126,10 +137,9 @@ def main():
     )
 
     logger(
-        f"Finished processing {len(samples)} samples in "
-        f"{time() - run_start_time:.1f}s"
+        f"Finished processing {len(samples)} samples in {time() - run_start_time:.1f}s"
     )
-    save_log(output_dir / "processing.txt", verbose=True)
+    save_log(output_dir / "processing.txt", verbose=False)
 
 
 if __name__ == "__main__":
